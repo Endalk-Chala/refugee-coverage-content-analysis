@@ -6,7 +6,8 @@ REGISTER = [
     ("item_id", "ARL-0001 style. Assign once and never reuse."),
     ("case", "afrikaner | parris. The paired contrast."),
     ("outlet", "Exact masthead."),
-    ("outlet_category", "national_elite | wire | partisan | minnesota"),
+    ("outlet_category", "national_elite | wire | partisan | minnesota. From v0.3 only national_elite and "
+     "minnesota items are coded; wire and partisan outlets are counted for attention and not coded."),
     ("genre", "news | analysis | opinion | editorial | letter. Coded as distinct categories, not pooled."),
     ("pub_date", "ISO date of first publication."),
     ("headline", "As published. Record the web headline if it differs from print, and say which in notes."),
@@ -18,9 +19,16 @@ REGISTER = [
     ("wire_origin", "ap | reuters | none. Set for wire copy and for republications of it."),
     ("republication_of", "item_id of the wire original, where this item is a reprint."),
     ("in_sample", "yes | no. A no needs an exclusion_reason."),
-    ("exclusion_reason", "off_topic | duplicate | wire_reprint | paywalled_unobtainable | not_original_reporting | outside_window"),
+    ("exclusion_reason", "off_topic | duplicate | wire_reprint | paywalled_unobtainable | not_original_reporting | "
+     "outside_window | passing_mention | format | context_set | opinion_set | attention_only_outlet"),
     ("cda_subsample", "yes | no. The 20 to 30 texts for discourse analysis."),
     ("cda_rationale", "Why this text was selected: typical case, extreme case, hinge moment, deviant case."),
+    ("sample_role", "core | context_minnesota_enforcement | context_other_refugee_policy | "
+     "context_us_south_africa | context_broader_politics | opinion | excluded. Added in v0.3. Only core "
+     "items are in_sample and coded. Context items are counted and reported, not coded. Core means: for "
+     "the Afrikaner case, a news item about the admission of white South Africans as refugees; for the "
+     "PARRIS case, a news item about the re-examination of already-admitted refugees or immigrants, in "
+     "Minnesota or nationally."),
 ]
 
 # ---------------------------------------------------------------------------
@@ -37,7 +45,11 @@ CARIN_NOTE = (
     "challenge' is not a Control judgement. Direction is always coded from the standpoint of "
     "the population's claim to protection: favourable supports the claim, unfavourable "
     "undercuts it. Voice records who makes the judgement, so that an official's accusation "
-    "reported by a journalist is not counted as the journalist's own."
+    "reported by a journalist is not counted as the journalist's own. The population is the one "
+    "the case is about: Afrikaners or white South Africans admitted or seeking admission as "
+    "refugees, and refugees or other immigrants already admitted whose status is being "
+    "re-examined. A judgement about immigrants in general, or about fraud committed by other "
+    "people, is coded only when the item applies it to that population."
 )
 
 _CARIN = [
@@ -272,7 +284,7 @@ ADMIN = [
 ]
 
 # ---------------------------------------------------------------------------
-# Reliability design (v0.2). Printed at the end of the codebook.
+# Reliability design (v0.2, unchanged in v0.3). Printed at the end of the codebook.
 RELIABILITY_DESIGN = (
     "Two human coders, each working without sight of the other's codes or of any earlier "
     "coding. Training uses ten items that are not in the reliability sample; the codebook is "

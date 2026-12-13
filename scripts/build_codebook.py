@@ -14,11 +14,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import vars as V  # noqa: E402
 
-DEFAULT_VERSION = "Version 0.2, 24 November 2026."
+DEFAULT_VERSION = "Version 0.3, 13 December 2026."
 
 INTRO = (
     "The unit of analysis is the news item. One row per in-sample item in the `coding` sheet, "
-    "one row per retrieved item in `register`.\n\n"
+    "one row per retrieved item in `register`. In-sample items are news items with `sample_role` "
+    "core, from the seven outlets searched in library databases (New York Times, Washington Post, "
+    "Wall Street Journal, CNN, Star Tribune, St. Paul Pioneer Press, MinnPost). Opinion pieces and "
+    "context items are registered and counted, not coded.\n\n"
     "A code you cannot apply from the text alone is a code that needs rewriting. Where you had "
     "to decide rather than read off, set `flag_adjudication` to yes and say why in `coder_notes`: "
     "those flags are where the instrument gets improved between the pilot and the full run."
