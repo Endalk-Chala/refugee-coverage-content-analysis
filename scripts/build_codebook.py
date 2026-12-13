@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import vars as V  # noqa: E402
 
-DEFAULT_VERSION = "Version 0.3, 13 December 2026."
+DEFAULT_VERSION = "Version 0.4, 13 December 2026."
 
 INTRO = (
     "The unit of analysis is the news item. One row per in-sample item in the `coding` sheet, "
@@ -86,7 +86,8 @@ def build(version):
     doc += [variable(v) for v in core]
     if carin:
         doc += ["## Deservingness criteria (CARIN)", V.CARIN_NOTE,
-                "Three variables per criterion: present, direction and voice. The criteria follow "
+                "Four variables per criterion: a favourable judgement and its voice, an unfavourable "
+                "judgement and its voice. The criteria follow "
                 "van Oorschot (2000, 2006); their application to news content follows De Coninck "
                 "and Steeman (2026)."]
         doc += [variable(v) for v in carin]

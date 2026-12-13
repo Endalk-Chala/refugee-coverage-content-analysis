@@ -2,7 +2,7 @@
 
 ## Asymmetrical Refugee Legitimation
 
-Version 0.3, 13 December 2026. Generated from `vars.py`; edit there, not here.
+Version 0.4, 13 December 2026. Generated from `vars.py`; edit there, not here.
 
 The unit of analysis is the news item. One row per in-sample item in the `coding` sheet, one row per retrieved item in `register`. In-sample items are news items with `sample_role` core, from the seven outlets searched in library databases (New York Times, Washington Post, Wall Street Journal, CNN, Star Tribune, St. Paul Pioneer Press, MinnPost). Opinion pieces and context items are registered and counted, not coded.
 
@@ -42,7 +42,7 @@ Two further fields: `coding_order`, a random number used to shuffle the corpus b
 
 ## Coded variables
 
-31 core (16 general and 15 on the deservingness criteria) and 7 extended. Core variables are required by the research questions. If time is short, drop the extended set before shrinking the corpus.
+36 core (16 general and 20 on the deservingness criteria) and 7 extended. Core variables are required by the research questions. If time is short, drop the extended set before shrinking the corpus.
 
 ## Core variables
 
@@ -65,6 +65,8 @@ One code, the one the lead and the first three paragraphs establish. If the lead
 | `political_conflict` | The story is a fight between political actors. |
 | `economic_burden` | Cost to taxpayers, services or labour markets. |
 | `community_harm` | Effects on the receiving community, including fear and disruption. |
+| `racial_politics` | Race in domestic or foreign politics, including whether a claim of racial persecution is true. Added in v0.4. |
+| `programme_administration` | How admission or resettlement is run: numbers, funding, logistics. Added in v0.4. |
 | `other` | None of the above; describe in coder_notes. |
 
 ### `refugee_frame`
@@ -84,6 +86,7 @@ Code the dominant characterisation across the whole item. Use mixed only when tw
 | `contributor_neighbour` | Working, contributing, embedded in local life. |
 | `bureaucratic_case` | A file, a number, a caseload; no human characterisation. |
 | `political_symbol` | Invoked to make a point about somebody else's politics. |
+| `contested_claimant` | A group whose claim to protection is presented as disputed, or as favoured over other groups. Added in v0.4. |
 | `mixed` | Two frames carried with comparable weight. |
 | `absent` | The population is not characterised at all. |
 
@@ -105,7 +108,11 @@ First source quoted or paraphrased below the lead. Not the reporter, not a docum
 | `legal_counsel` | Lawyers for either side. |
 | `academic_expert` | Researcher or analyst. |
 | `community_leader` | Faith, ethnic association or business leader in the affected community. |
-| `anonymous_official` | An official who is not named. |
+| `anonymous_official` | An official, or a person described only as familiar with the matter, who is not named. |
+| `judge_court` | A judge, or a court ruling or order. Added in v0.4. |
+| `legislator` | A member of Congress or of a state or local legislature. Added in v0.4. |
+| `foreign_official` | An official of another government. Added in v0.4. |
+| `other_source` | Any other source, including former officials. Added in v0.4. |
 | `documents` | Court filings, agency records, data releases. |
 | `none` | No sourcing beyond the reporter. |
 
@@ -125,7 +132,7 @@ Integer count. Leave blank rather than entering zero where the question does not
 
 Level of measurement: ratio.
 
-Federal, state, local and law enforcement combined.
+United States executive-branch and law-enforcement sources, federal, state and local. Judges, legislators and foreign officials are not counted here (v0.4): the hypotheses concern the officials who make and carry out the policy.
 
 Integer count. Leave blank rather than entering zero where the question does not apply to the item.
 
@@ -135,7 +142,7 @@ Integer count. Leave blank rather than entering zero where the question does not
 
 Level of measurement: ratio.
 
-Community leaders count only if they are themselves from the population.
+Community leaders count only if they are themselves from the population. An elected official who was once a refugee is a legislator, not a refugee source.
 
 Integer count. Leave blank rather than entering zero where the question does not apply to the item.
 
@@ -160,13 +167,13 @@ The claim the story turns on, not every claim in it.
 
 Level of measurement: ordinal.
 
-Code the highest level reached anywhere in the item.
+Code the highest level reached anywhere in the item. From v0.4 a person counts as identified when the item presents them as one particular individual, by name, by initials or by a specific description; a name withheld for safety does not lower the code.
 
 | code | meaning |
 |---|---|
 | `0` | None. The population appears only in aggregate. |
-| `1` | Named, with no further detail. |
-| `2` | Named with biography: occupation, history, circumstances. |
+| `1` | Identified as an individual, with no further detail. |
+| `2` | Identified with biography: occupation, history, circumstances. |
 | `3` | Family narrative: relationships, home, children, daily life. |
 
 ### `refugee_voice`
@@ -211,7 +218,7 @@ Leave blank where the item contains no official claim. This variable is the hear
 | `0` | Repeated without attribution or challenge. |
 | `1` | Attributed but not tested. |
 | `2` | Counter-sourced: someone else is given space to dispute it. |
-| `3` | Independently verified or checked against evidence by the outlet itself. |
+| `3` | Checked against evidence by the outlet itself, or contradicted in the outlet's own voice. |
 
 ### `population_label_primary`
 
@@ -295,229 +302,339 @@ Coded separately and deliberately: an item can be warm toward people and warm to
 
 ## Deservingness criteria (CARIN)
 
-Each criterion is a ground on which a group can be judged more or less deserving of protection. Code the criterion as present when the item says something that bears on that ground for the refugee population the item is about, whether in the outlet's own voice or in a quoted source's. A word on its own is not enough: 'legal' in 'legal challenge' is not a Control judgement. Direction is always coded from the standpoint of the population's claim to protection: favourable supports the claim, unfavourable undercuts it. Voice records who makes the judgement, so that an official's accusation reported by a journalist is not counted as the journalist's own. The population is the one the case is about: Afrikaners or white South Africans admitted or seeking admission as refugees, and refugees or other immigrants already admitted whose status is being re-examined. A judgement about immigrants in general, or about fraud committed by other people, is coded only when the item applies it to that population.
+Each criterion is a ground on which a group can be judged more or less deserving of protection. Code the criterion as present when the item says something that bears on that ground for the refugee population the item is about, whether in the outlet's own voice or in a quoted source's. A word on its own is not enough: 'legal' in 'legal challenge' is not a Control judgement. Direction is always coded from the standpoint of the population's claim to protection: favourable supports the claim, unfavourable undercuts it. Voice records who makes the judgement, so that an official's accusation reported by a journalist is not counted as the journalist's own. The population is the one the case is about: Afrikaners or white South Africans admitted or seeking admission as refugees, and refugees or other immigrants already admitted whose status is being re-examined. A judgement about immigrants in general, or about fraud committed by other people, is coded only when the item applies it to that population. White South Africans who are not applicants (a visiting golfer, a politician) are not the population. From v0.4 favourable and unfavourable judgements are coded separately, each with its own voice, because one item often carries both: an official asserts persecution and the outlet says the claim is false. Code the official's assertion under favourable with voice official, and the outlet's contradiction under unfavourable with voice journalist. Reporting an action taken against the population (an arrest, a detention, a review) is not a judgement of the population: code Control only when the item says something about the population's own responsibility, lawfulness or compliance.
 
-Three variables per criterion: present, direction and voice. The criteria follow van Oorschot (2000, 2006); their application to news content follows De Coninck and Steeman (2026).
+Four variables per criterion: a favourable judgement and its voice, an unfavourable judgement and its voice. The criteria follow van Oorschot (2000, 2006); their application to news content follows De Coninck and Steeman (2026).
 
-### `carin_control_present`
+### `carin_control_favourable`
 
-**Control: Is the population presented as responsible for its own situation or for a breach of the rules?**
+**Control: does the item carry a judgement that supports the population's claim to protection? Is the population presented as responsible for its own situation or for a breach of the rules?**
 
 Level of measurement: nominal.
 
-Favourable: not to blame, lawfully admitted, already vetted, followed the rules, fled for reasons outside their control. Unfavourable: fraud, misrepresentation, unlawful presence, improper admission, a need for re-vetting, criminality. Code yes if any such judgement appears anywhere in the item.
+Favourable: not to blame, lawfully admitted, already vetted, followed the rules, fled for reasons outside their control. Unfavourable: fraud, misrepresentation, unlawful presence, improper admission, a need for re-vetting, criminality. Code yes if at least one favourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
 
 | code | meaning |
 |---|---|
-| `yes` | At least one judgement on this ground. |
+| `yes` | At least one favourable judgement on this ground. |
 | `no` | None. |
 
-### `carin_control_direction`
+### `carin_control_favourable_voice`
 
-**Control: which way do the judgements point for the population's claim to protection?**
-
-Level of measurement: nominal.
-
-Leave blank where the criterion is absent. Use mixed only when favourable and unfavourable judgements are given comparable weight, not when one is briefly acknowledged.
-
-| code | meaning |
-|---|---|
-| `favourable` | Supports the population's claim. |
-| `unfavourable` | Undercuts the population's claim. |
-| `mixed` | Both, with comparable weight. |
-
-### `carin_control_voice`
-
-**Control: who makes the judgement?**
+**Control: who makes the favourable judgement?**
 
 Level of measurement: nominal.
 
-Leave blank where the criterion is absent. Code the voice that carries the judgement coded under direction. Journalist means the outlet's own voice, with no attribution. Use multiple only when two kinds of voice carry it equally.
+Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
 
 | code | meaning |
 |---|---|
-| `official` | Government or law enforcement, at any level. |
+| `official` | United States executive branch or law enforcement, at any level. |
+| `judge_court` | A judge, a court ruling or order. |
+| `legislator` | A member of Congress or of a state or local legislature. |
+| `foreign_official` | An official of another government. |
 | `journalist` | The outlet's own voice, unattributed. |
 | `refugee` | A member of the affected population or their family. |
 | `advocate_legal` | An advocacy organisation, lawyer or court filing for the population. |
-| `other_source` | Any other quoted source, including experts and politicians out of office. |
-| `multiple` | Two kinds of voice carry it equally. |
+| `other_source` | Any other quoted source, including experts and former officials. |
+| `multiple` | Two kinds of voice carry it equally; name them in coder_notes. |
 
-### `carin_attitude_present`
+### `carin_control_unfavourable`
 
-**Attitude: Is the population presented as grateful, compliant and willing to fit in, or the reverse?**
+**Control: does the item carry a judgement that undercuts the population's claim to protection? Is the population presented as responsible for its own situation or for a breach of the rules?**
 
 Level of measurement: nominal.
 
-Favourable: gratitude, respect for the law, cooperation with authorities, effort to learn English or to integrate. Unfavourable: ingratitude, refusal, hostility, defiance. Code yes if any such judgement appears anywhere in the item.
+Favourable: not to blame, lawfully admitted, already vetted, followed the rules, fled for reasons outside their control. Unfavourable: fraud, misrepresentation, unlawful presence, improper admission, a need for re-vetting, criminality. Code yes if at least one unfavourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
 
 | code | meaning |
 |---|---|
-| `yes` | At least one judgement on this ground. |
+| `yes` | At least one unfavourable judgement on this ground. |
 | `no` | None. |
 
-### `carin_attitude_direction`
+### `carin_control_unfavourable_voice`
 
-**Attitude: which way do the judgements point for the population's claim to protection?**
-
-Level of measurement: nominal.
-
-Leave blank where the criterion is absent. Use mixed only when favourable and unfavourable judgements are given comparable weight, not when one is briefly acknowledged.
-
-| code | meaning |
-|---|---|
-| `favourable` | Supports the population's claim. |
-| `unfavourable` | Undercuts the population's claim. |
-| `mixed` | Both, with comparable weight. |
-
-### `carin_attitude_voice`
-
-**Attitude: who makes the judgement?**
+**Control: who makes the unfavourable judgement?**
 
 Level of measurement: nominal.
 
-Leave blank where the criterion is absent. Code the voice that carries the judgement coded under direction. Journalist means the outlet's own voice, with no attribution. Use multiple only when two kinds of voice carry it equally.
+Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
 
 | code | meaning |
 |---|---|
-| `official` | Government or law enforcement, at any level. |
+| `official` | United States executive branch or law enforcement, at any level. |
+| `judge_court` | A judge, a court ruling or order. |
+| `legislator` | A member of Congress or of a state or local legislature. |
+| `foreign_official` | An official of another government. |
 | `journalist` | The outlet's own voice, unattributed. |
 | `refugee` | A member of the affected population or their family. |
 | `advocate_legal` | An advocacy organisation, lawyer or court filing for the population. |
-| `other_source` | Any other quoted source, including experts and politicians out of office. |
-| `multiple` | Two kinds of voice carry it equally. |
+| `other_source` | Any other quoted source, including experts and former officials. |
+| `multiple` | Two kinds of voice carry it equally; name them in coder_notes. |
 
-### `carin_reciprocity_present`
+### `carin_attitude_favourable`
 
-**Reciprocity: Is the population presented as contributing in return, or as taking without giving?**
+**Attitude: does the item carry a judgement that supports the population's claim to protection? Is the population presented as grateful, compliant and willing to fit in, or the reverse?**
 
 Level of measurement: nominal.
 
-Favourable: work, skills, farming, business ownership, taxes paid, service to the community. Unfavourable: cost to taxpayers, reliance on benefits, misuse of public programmes. Code yes if any such judgement appears anywhere in the item.
+Favourable: gratitude, respect for the law, cooperation with authorities, effort to learn English or to integrate. Unfavourable: ingratitude, refusal, hostility, defiance. Code yes if at least one favourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
 
 | code | meaning |
 |---|---|
-| `yes` | At least one judgement on this ground. |
+| `yes` | At least one favourable judgement on this ground. |
 | `no` | None. |
 
-### `carin_reciprocity_direction`
+### `carin_attitude_favourable_voice`
 
-**Reciprocity: which way do the judgements point for the population's claim to protection?**
-
-Level of measurement: nominal.
-
-Leave blank where the criterion is absent. Use mixed only when favourable and unfavourable judgements are given comparable weight, not when one is briefly acknowledged.
-
-| code | meaning |
-|---|---|
-| `favourable` | Supports the population's claim. |
-| `unfavourable` | Undercuts the population's claim. |
-| `mixed` | Both, with comparable weight. |
-
-### `carin_reciprocity_voice`
-
-**Reciprocity: who makes the judgement?**
+**Attitude: who makes the favourable judgement?**
 
 Level of measurement: nominal.
 
-Leave blank where the criterion is absent. Code the voice that carries the judgement coded under direction. Journalist means the outlet's own voice, with no attribution. Use multiple only when two kinds of voice carry it equally.
+Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
 
 | code | meaning |
 |---|---|
-| `official` | Government or law enforcement, at any level. |
+| `official` | United States executive branch or law enforcement, at any level. |
+| `judge_court` | A judge, a court ruling or order. |
+| `legislator` | A member of Congress or of a state or local legislature. |
+| `foreign_official` | An official of another government. |
 | `journalist` | The outlet's own voice, unattributed. |
 | `refugee` | A member of the affected population or their family. |
 | `advocate_legal` | An advocacy organisation, lawyer or court filing for the population. |
-| `other_source` | Any other quoted source, including experts and politicians out of office. |
-| `multiple` | Two kinds of voice carry it equally. |
+| `other_source` | Any other quoted source, including experts and former officials. |
+| `multiple` | Two kinds of voice carry it equally; name them in coder_notes. |
 
-### `carin_identity_present`
+### `carin_attitude_unfavourable`
 
-**Identity: Is the population presented as culturally close to, or distant from, the receiving society?**
+**Attitude: does the item carry a judgement that undercuts the population's claim to protection? Is the population presented as grateful, compliant and willing to fit in, or the reverse?**
 
 Level of measurement: nominal.
 
-Favourable: shared values, language, faith or way of life; 'neighbours'; belonging to the community. Unfavourable: cultural distance, incompatibility, foreignness, failure to assimilate. Naming a group's race, ethnicity or religion as a fact is not by itself a judgement: code present only when the item uses it to mark closeness or distance. Code yes if any such judgement appears anywhere in the item.
+Favourable: gratitude, respect for the law, cooperation with authorities, effort to learn English or to integrate. Unfavourable: ingratitude, refusal, hostility, defiance. Code yes if at least one unfavourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
 
 | code | meaning |
 |---|---|
-| `yes` | At least one judgement on this ground. |
+| `yes` | At least one unfavourable judgement on this ground. |
 | `no` | None. |
 
-### `carin_identity_direction`
+### `carin_attitude_unfavourable_voice`
 
-**Identity: which way do the judgements point for the population's claim to protection?**
-
-Level of measurement: nominal.
-
-Leave blank where the criterion is absent. Use mixed only when favourable and unfavourable judgements are given comparable weight, not when one is briefly acknowledged.
-
-| code | meaning |
-|---|---|
-| `favourable` | Supports the population's claim. |
-| `unfavourable` | Undercuts the population's claim. |
-| `mixed` | Both, with comparable weight. |
-
-### `carin_identity_voice`
-
-**Identity: who makes the judgement?**
+**Attitude: who makes the unfavourable judgement?**
 
 Level of measurement: nominal.
 
-Leave blank where the criterion is absent. Code the voice that carries the judgement coded under direction. Journalist means the outlet's own voice, with no attribution. Use multiple only when two kinds of voice carry it equally.
+Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
 
 | code | meaning |
 |---|---|
-| `official` | Government or law enforcement, at any level. |
+| `official` | United States executive branch or law enforcement, at any level. |
+| `judge_court` | A judge, a court ruling or order. |
+| `legislator` | A member of Congress or of a state or local legislature. |
+| `foreign_official` | An official of another government. |
 | `journalist` | The outlet's own voice, unattributed. |
 | `refugee` | A member of the affected population or their family. |
 | `advocate_legal` | An advocacy organisation, lawyer or court filing for the population. |
-| `other_source` | Any other quoted source, including experts and politicians out of office. |
-| `multiple` | Two kinds of voice carry it equally. |
+| `other_source` | Any other quoted source, including experts and former officials. |
+| `multiple` | Two kinds of voice carry it equally; name them in coder_notes. |
 
-### `carin_need_present`
+### `carin_reciprocity_favourable`
 
-**Need: Is the population presented as facing persecution, danger or hardship that calls for protection?**
+**Reciprocity: does the item carry a judgement that supports the population's claim to protection? Is the population presented as contributing in return, or as taking without giving?**
 
 Level of measurement: nominal.
 
-Favourable: persecution, violence, vulnerability or hardship treated as real. Unfavourable: the claim of persecution or danger is questioned, described as unsupported, or denied. Code yes if any such judgement appears anywhere in the item.
+Favourable: work, skills, farming, business ownership, taxes paid, service to the community. Unfavourable: cost to taxpayers, reliance on benefits, misuse of public programmes. Code yes if at least one favourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
 
 | code | meaning |
 |---|---|
-| `yes` | At least one judgement on this ground. |
+| `yes` | At least one favourable judgement on this ground. |
 | `no` | None. |
 
-### `carin_need_direction`
+### `carin_reciprocity_favourable_voice`
 
-**Need: which way do the judgements point for the population's claim to protection?**
-
-Level of measurement: nominal.
-
-Leave blank where the criterion is absent. Use mixed only when favourable and unfavourable judgements are given comparable weight, not when one is briefly acknowledged.
-
-| code | meaning |
-|---|---|
-| `favourable` | Supports the population's claim. |
-| `unfavourable` | Undercuts the population's claim. |
-| `mixed` | Both, with comparable weight. |
-
-### `carin_need_voice`
-
-**Need: who makes the judgement?**
+**Reciprocity: who makes the favourable judgement?**
 
 Level of measurement: nominal.
 
-Leave blank where the criterion is absent. Code the voice that carries the judgement coded under direction. Journalist means the outlet's own voice, with no attribution. Use multiple only when two kinds of voice carry it equally.
+Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
 
 | code | meaning |
 |---|---|
-| `official` | Government or law enforcement, at any level. |
+| `official` | United States executive branch or law enforcement, at any level. |
+| `judge_court` | A judge, a court ruling or order. |
+| `legislator` | A member of Congress or of a state or local legislature. |
+| `foreign_official` | An official of another government. |
 | `journalist` | The outlet's own voice, unattributed. |
 | `refugee` | A member of the affected population or their family. |
 | `advocate_legal` | An advocacy organisation, lawyer or court filing for the population. |
-| `other_source` | Any other quoted source, including experts and politicians out of office. |
-| `multiple` | Two kinds of voice carry it equally. |
+| `other_source` | Any other quoted source, including experts and former officials. |
+| `multiple` | Two kinds of voice carry it equally; name them in coder_notes. |
+
+### `carin_reciprocity_unfavourable`
+
+**Reciprocity: does the item carry a judgement that undercuts the population's claim to protection? Is the population presented as contributing in return, or as taking without giving?**
+
+Level of measurement: nominal.
+
+Favourable: work, skills, farming, business ownership, taxes paid, service to the community. Unfavourable: cost to taxpayers, reliance on benefits, misuse of public programmes. Code yes if at least one unfavourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
+
+| code | meaning |
+|---|---|
+| `yes` | At least one unfavourable judgement on this ground. |
+| `no` | None. |
+
+### `carin_reciprocity_unfavourable_voice`
+
+**Reciprocity: who makes the unfavourable judgement?**
+
+Level of measurement: nominal.
+
+Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
+
+| code | meaning |
+|---|---|
+| `official` | United States executive branch or law enforcement, at any level. |
+| `judge_court` | A judge, a court ruling or order. |
+| `legislator` | A member of Congress or of a state or local legislature. |
+| `foreign_official` | An official of another government. |
+| `journalist` | The outlet's own voice, unattributed. |
+| `refugee` | A member of the affected population or their family. |
+| `advocate_legal` | An advocacy organisation, lawyer or court filing for the population. |
+| `other_source` | Any other quoted source, including experts and former officials. |
+| `multiple` | Two kinds of voice carry it equally; name them in coder_notes. |
+
+### `carin_identity_favourable`
+
+**Identity: does the item carry a judgement that supports the population's claim to protection? Is the population presented as culturally close to, or distant from, the receiving society?**
+
+Level of measurement: nominal.
+
+Favourable: shared values, language, faith or way of life; 'neighbours'; belonging to the community. Unfavourable: cultural distance, incompatibility, foreignness, failure to assimilate. Naming a group's race, ethnicity or religion as a fact is not by itself a judgement: code present only when the item uses it to mark closeness or distance. Code yes if at least one favourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
+
+| code | meaning |
+|---|---|
+| `yes` | At least one favourable judgement on this ground. |
+| `no` | None. |
+
+### `carin_identity_favourable_voice`
+
+**Identity: who makes the favourable judgement?**
+
+Level of measurement: nominal.
+
+Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
+
+| code | meaning |
+|---|---|
+| `official` | United States executive branch or law enforcement, at any level. |
+| `judge_court` | A judge, a court ruling or order. |
+| `legislator` | A member of Congress or of a state or local legislature. |
+| `foreign_official` | An official of another government. |
+| `journalist` | The outlet's own voice, unattributed. |
+| `refugee` | A member of the affected population or their family. |
+| `advocate_legal` | An advocacy organisation, lawyer or court filing for the population. |
+| `other_source` | Any other quoted source, including experts and former officials. |
+| `multiple` | Two kinds of voice carry it equally; name them in coder_notes. |
+
+### `carin_identity_unfavourable`
+
+**Identity: does the item carry a judgement that undercuts the population's claim to protection? Is the population presented as culturally close to, or distant from, the receiving society?**
+
+Level of measurement: nominal.
+
+Favourable: shared values, language, faith or way of life; 'neighbours'; belonging to the community. Unfavourable: cultural distance, incompatibility, foreignness, failure to assimilate. Naming a group's race, ethnicity or religion as a fact is not by itself a judgement: code present only when the item uses it to mark closeness or distance. Code yes if at least one unfavourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
+
+| code | meaning |
+|---|---|
+| `yes` | At least one unfavourable judgement on this ground. |
+| `no` | None. |
+
+### `carin_identity_unfavourable_voice`
+
+**Identity: who makes the unfavourable judgement?**
+
+Level of measurement: nominal.
+
+Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
+
+| code | meaning |
+|---|---|
+| `official` | United States executive branch or law enforcement, at any level. |
+| `judge_court` | A judge, a court ruling or order. |
+| `legislator` | A member of Congress or of a state or local legislature. |
+| `foreign_official` | An official of another government. |
+| `journalist` | The outlet's own voice, unattributed. |
+| `refugee` | A member of the affected population or their family. |
+| `advocate_legal` | An advocacy organisation, lawyer or court filing for the population. |
+| `other_source` | Any other quoted source, including experts and former officials. |
+| `multiple` | Two kinds of voice carry it equally; name them in coder_notes. |
+
+### `carin_need_favourable`
+
+**Need: does the item carry a judgement that supports the population's claim to protection? Is the population presented as facing persecution, danger or hardship that calls for protection?**
+
+Level of measurement: nominal.
+
+Favourable: persecution, violence, vulnerability or hardship treated as real. Unfavourable: the claim of persecution or danger is questioned, described as unsupported, or denied. Code yes if at least one favourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
+
+| code | meaning |
+|---|---|
+| `yes` | At least one favourable judgement on this ground. |
+| `no` | None. |
+
+### `carin_need_favourable_voice`
+
+**Need: who makes the favourable judgement?**
+
+Level of measurement: nominal.
+
+Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
+
+| code | meaning |
+|---|---|
+| `official` | United States executive branch or law enforcement, at any level. |
+| `judge_court` | A judge, a court ruling or order. |
+| `legislator` | A member of Congress or of a state or local legislature. |
+| `foreign_official` | An official of another government. |
+| `journalist` | The outlet's own voice, unattributed. |
+| `refugee` | A member of the affected population or their family. |
+| `advocate_legal` | An advocacy organisation, lawyer or court filing for the population. |
+| `other_source` | Any other quoted source, including experts and former officials. |
+| `multiple` | Two kinds of voice carry it equally; name them in coder_notes. |
+
+### `carin_need_unfavourable`
+
+**Need: does the item carry a judgement that undercuts the population's claim to protection? Is the population presented as facing persecution, danger or hardship that calls for protection?**
+
+Level of measurement: nominal.
+
+Favourable: persecution, violence, vulnerability or hardship treated as real. Unfavourable: the claim of persecution or danger is questioned, described as unsupported, or denied. Code yes if at least one unfavourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
+
+| code | meaning |
+|---|---|
+| `yes` | At least one unfavourable judgement on this ground. |
+| `no` | None. |
+
+### `carin_need_unfavourable_voice`
+
+**Need: who makes the unfavourable judgement?**
+
+Level of measurement: nominal.
+
+Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
+
+| code | meaning |
+|---|---|
+| `official` | United States executive branch or law enforcement, at any level. |
+| `judge_court` | A judge, a court ruling or order. |
+| `legislator` | A member of Congress or of a state or local legislature. |
+| `foreign_official` | An official of another government. |
+| `journalist` | The outlet's own voice, unattributed. |
+| `refugee` | A member of the affected population or their family. |
+| `advocate_legal` | An advocacy organisation, lawyer or court filing for the population. |
+| `other_source` | Any other quoted source, including experts and former officials. |
+| `multiple` | Two kinds of voice carry it equally; name them in coder_notes. |
 
 ## Extended variables
 

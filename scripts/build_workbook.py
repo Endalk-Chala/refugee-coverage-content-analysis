@@ -64,7 +64,7 @@ ws.column_dimensions["A"].width = 26
 ws.column_dimensions["B"].width = 104
 rows = [
     ("Asymmetrical Refugee Legitimation", None),
-    ("Coding workbook, version 0.3. Two human coders; see the codebook, Reliability design.", None),
+    ("Coding workbook, version 0.4. Two human coders; see the codebook, Reliability design.", None),
     ("Author", "Endalkachew H. Chala, Community Fellow, Center for an Informed Public, University of Washington"),
     ("Built", "24 November 2026 (v0.1: 23 September 2026)"),
     (None, None),

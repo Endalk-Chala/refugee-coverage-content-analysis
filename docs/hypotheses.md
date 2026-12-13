@@ -38,7 +38,7 @@ Local against national (PARRIS items):
 - **H4 (Proximity).** Minnesota outlets carry favourable Need and favourable Reciprocity
   judgements in a larger share of items than national outlets do.
 - **H5 (Refugee voice).** Minnesota outlets more often give the judgement to a member of the
-  affected population (`carin_*_voice` = refugee; `refugee_voice`; `n_sources_refugee`).
+  affected population (`carin_*_favourable_voice` = refugee; `refugee_voice`; `n_sources_refugee`).
 
 H1 and H2 follow from De Coninck and Steeman's finding that coverage of a population presented
 as culturally close foregrounded Need and inclusive Identity while Control receded. H3 is this
@@ -54,9 +54,9 @@ study's own expectation and is labelled as such in the paper.
 
 | Concept | Variables |
 |---|---|
-| Criterion present | `carin_<criterion>_present` |
-| Direction | `carin_<criterion>_direction` |
-| Who voices it | `carin_<criterion>_voice` |
+| Criterion present | `carin_<criterion>_favourable` or `carin_<criterion>_unfavourable` = yes (codebook v0.4; was `carin_<criterion>_present`) |
+| Direction | which of the two is yes; both can be (v0.4; was `carin_<criterion>_direction`) |
+| Who voices it | `carin_<criterion>_favourable_voice`, `carin_<criterion>_unfavourable_voice` (v0.4; was `carin_<criterion>_voice`) |
 | Sourcing | `n_sources_total`, `n_sources_official`, `n_sources_refugee`, `primary_source_type` |
 | Individualisation and voice | `individualisation`, `refugee_voice` |
 | Treatment of official claims | `official_claim_treatment` |
