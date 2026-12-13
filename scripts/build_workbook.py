@@ -64,7 +64,7 @@ ws.column_dimensions["A"].width = 26
 ws.column_dimensions["B"].width = 104
 rows = [
     ("Asymmetrical Refugee Legitimation", None),
-    ("Coding workbook, version 0.2. Two human coders; see the codebook, Reliability design.", None),
+    ("Coding workbook, version 0.3. Two human coders; see the codebook, Reliability design.", None),
     ("Author", "Endalkachew H. Chala, Community Fellow, Center for an Informed Public, University of Washington"),
     ("Built", "24 November 2026 (v0.1: 23 September 2026)"),
     (None, None),
@@ -182,7 +182,10 @@ extra = {
     "genre": ["news", "analysis", "opinion", "editorial", "letter"],
     "in_sample": ["yes", "no"],
     "exclusion_reason": ["off_topic", "duplicate", "wire_reprint", "paywalled_unobtainable",
-                         "not_original_reporting", "outside_window"],
+                         "not_original_reporting", "outside_window", "passing_mention", "format",
+                         "context_set", "opinion_set", "attention_only_outlet"],
+    "sample_role": ["core", "context_minnesota_enforcement", "context_other_refugee_policy",
+                    "context_us_south_africa", "context_broader_politics", "opinion", "excluded"],
     "cda_subsample": ["yes", "no"],
     "wire_origin": ["ap", "reuters", "none"],
     "coding_round": ["1", "2"],
