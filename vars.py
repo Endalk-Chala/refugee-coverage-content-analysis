@@ -35,8 +35,8 @@ REGISTER = [
 # Deservingness criteria (CARIN): Control, Attitude, Reciprocity, Identity, Need.
 # Added 24 November 2026 (codebook v0.2). The criteria follow van Oorschot (2000, 2006)
 # and their use in news content analysis by De Coninck and Steeman (2026, Journalism &
-# Mass Communication Quarterly). Three variables per criterion: whether it is present,
-# which way it points, and who voices it.
+# Mass Communication Quarterly). Four variables per criterion from v0.4 (13 December 2026):
+# a favourable judgement and its voice, an unfavourable judgement and its voice.
 CARIN_NOTE = (
     "Each criterion is a ground on which a group can be judged more or less deserving of "
     "protection. Code the criterion as present when the item says something that bears on "
@@ -49,7 +49,15 @@ CARIN_NOTE = (
     "the case is about: Afrikaners or white South Africans admitted or seeking admission as "
     "refugees, and refugees or other immigrants already admitted whose status is being "
     "re-examined. A judgement about immigrants in general, or about fraud committed by other "
-    "people, is coded only when the item applies it to that population."
+    "people, is coded only when the item applies it to that population. White South Africans "
+    "who are not applicants (a visiting golfer, a politician) are not the population. "
+    "From v0.4 favourable and unfavourable judgements are coded separately, each with its own "
+    "voice, because one item often carries both: an official asserts persecution and the outlet "
+    "says the claim is false. Code the official's assertion under favourable with voice official, "
+    "and the outlet's contradiction under unfavourable with voice journalist. Reporting an action "
+    "taken against the population (an arrest, a detention, a review) is not a judgement of the "
+    "population: code Control only when the item says something about the population's own "
+    "responsibility, lawfulness or compliance."
 )
 
 _CARIN = [
@@ -78,36 +86,36 @@ _CARIN = [
      "the claim of persecution or danger is questioned, described as unsupported, or denied."),
 ]
 
+VOICE_VALUES = [
+    ("official", "United States executive branch or law enforcement, at any level."),
+    ("judge_court", "A judge, a court ruling or order."),
+    ("legislator", "A member of Congress or of a state or local legislature."),
+    ("foreign_official", "An official of another government."),
+    ("journalist", "The outlet's own voice, unattributed."),
+    ("refugee", "A member of the affected population or their family."),
+    ("advocate_legal", "An advocacy organisation, lawyer or court filing for the population."),
+    ("other_source", "Any other quoted source, including experts and former officials."),
+    ("multiple", "Two kinds of voice carry it equally; name them in coder_notes."),
+]
+
 def _carin_variables():
     out = []
     for key, label, question, guide in _CARIN:
-        out.append(dict(
-            name=f"carin_{key}_present", tier="core", lom="nominal",
-            question=f"{label}: {question}",
-            rule=guide + " Code yes if any such judgement appears anywhere in the item.",
-            values=[("yes", "At least one judgement on this ground."),
-                    ("no", "None.")]))
-        out.append(dict(
-            name=f"carin_{key}_direction", tier="core", lom="nominal",
-            question=f"{label}: which way do the judgements point for the population's claim to protection?",
-            rule="Leave blank where the criterion is absent. Use mixed only when favourable and "
-                 "unfavourable judgements are given comparable weight, not when one is briefly "
-                 "acknowledged.",
-            values=[("favourable", "Supports the population's claim."),
-                    ("unfavourable", "Undercuts the population's claim."),
-                    ("mixed", "Both, with comparable weight.")]))
-        out.append(dict(
-            name=f"carin_{key}_voice", tier="core", lom="nominal",
-            question=f"{label}: who makes the judgement?",
-            rule="Leave blank where the criterion is absent. Code the voice that carries the "
-                 "judgement coded under direction. Journalist means the outlet's own voice, with "
-                 "no attribution. Use multiple only when two kinds of voice carry it equally.",
-            values=[("official", "Government or law enforcement, at any level."),
-                    ("journalist", "The outlet's own voice, unattributed."),
-                    ("refugee", "A member of the affected population or their family."),
-                    ("advocate_legal", "An advocacy organisation, lawyer or court filing for the population."),
-                    ("other_source", "Any other quoted source, including experts and politicians out of office."),
-                    ("multiple", "Two kinds of voice carry it equally.")]))
+        for side, meaning in (("favourable", "supports"), ("unfavourable", "undercuts")):
+            out.append(dict(
+                name=f"carin_{key}_{side}", tier="core", lom="nominal",
+                question=f"{label}: does the item carry a judgement that {meaning} the population's claim to protection? {question}",
+                rule=guide + f" Code yes if at least one {side} judgement on this ground appears "
+                     "anywhere in the item, whoever voices it and whether or not the item goes on "
+                     "to dispute it.",
+                values=[("yes", f"At least one {side} judgement on this ground."),
+                        ("no", "None.")]))
+            out.append(dict(
+                name=f"carin_{key}_{side}_voice", tier="core", lom="nominal",
+                question=f"{label}: who makes the {side} judgement?",
+                rule="Leave blank where there is no such judgement. Code the voice that carries it "
+                     "with most weight. Journalist means the outlet's own voice, with no attribution.",
+                values=VOICE_VALUES))
     return out
 
 CARIN_VARIABLES = _carin_variables()
@@ -127,6 +135,8 @@ VARIABLES = [
              ("political_conflict", "The story is a fight between political actors."),
              ("economic_burden", "Cost to taxpayers, services or labour markets."),
              ("community_harm", "Effects on the receiving community, including fear and disruption."),
+             ("racial_politics", "Race in domestic or foreign politics, including whether a claim of racial persecution is true. Added in v0.4."),
+             ("programme_administration", "How admission or resettlement is run: numbers, funding, logistics. Added in v0.4."),
              ("other", "None of the above; describe in coder_notes."),
          ]),
     dict(name="refugee_frame", tier="core", lom="nominal",
@@ -141,6 +151,7 @@ VARIABLES = [
              ("contributor_neighbour", "Working, contributing, embedded in local life."),
              ("bureaucratic_case", "A file, a number, a caseload; no human characterisation."),
              ("political_symbol", "Invoked to make a point about somebody else's politics."),
+             ("contested_claimant", "A group whose claim to protection is presented as disputed, or as favoured over other groups. Added in v0.4."),
              ("mixed", "Two frames carried with comparable weight."),
              ("absent", "The population is not characterised at all."),
          ]),
@@ -161,7 +172,11 @@ VARIABLES = [
              ("legal_counsel", "Lawyers for either side."),
              ("academic_expert", "Researcher or analyst."),
              ("community_leader", "Faith, ethnic association or business leader in the affected community."),
-             ("anonymous_official", "An official who is not named."),
+             ("anonymous_official", "An official, or a person described only as familiar with the matter, who is not named."),
+             ("judge_court", "A judge, or a court ruling or order. Added in v0.4."),
+             ("legislator", "A member of Congress or of a state or local legislature. Added in v0.4."),
+             ("foreign_official", "An official of another government. Added in v0.4."),
+             ("other_source", "Any other source, including former officials. Added in v0.4."),
              ("documents", "Court filings, agency records, data releases."),
              ("none", "No sourcing beyond the reporter."),
          ]),
@@ -171,10 +186,13 @@ VARIABLES = [
          values=[]),
     dict(name="n_sources_official", tier="core", lom="ratio",
          question="Of those, how many are government sources?",
-         rule="Federal, state, local and law enforcement combined.", values=[]),
+         rule="United States executive-branch and law-enforcement sources, federal, state and local. "
+              "Judges, legislators and foreign officials are not counted here (v0.4): the hypotheses "
+              "concern the officials who make and carry out the policy.", values=[]),
     dict(name="n_sources_refugee", tier="core", lom="ratio",
          question="Of those, how many are members of the affected population or their families?",
-         rule="Community leaders count only if they are themselves from the population.", values=[]),
+         rule="Community leaders count only if they are themselves from the population. An elected "
+              "official who was once a refugee is a legislator, not a refugee source.", values=[]),
     dict(name="n_sources_advocacy", tier="extended", lom="ratio",
          question="Of those, how many are advocacy organisations or legal counsel for the population?",
          rule="", values=[]),
@@ -189,10 +207,12 @@ VARIABLES = [
          ]),
     dict(name="individualisation", tier="core", lom="ordinal",
          question="How far is any member of the population presented as a particular person?",
-         rule="Code the highest level reached anywhere in the item.",
+         rule="Code the highest level reached anywhere in the item. From v0.4 a person counts as "
+              "identified when the item presents them as one particular individual, by name, by "
+              "initials or by a specific description; a name withheld for safety does not lower the code.",
          values=[("0", "None. The population appears only in aggregate."),
-                 ("1", "Named, with no further detail."),
-                 ("2", "Named with biography: occupation, history, circumstances."),
+                 ("1", "Identified as an individual, with no further detail."),
+                 ("2", "Identified with biography: occupation, history, circumstances."),
                  ("3", "Family narrative: relationships, home, children, daily life.")]),
     dict(name="refugee_voice", tier="core", lom="ordinal",
          question="Does a member of the population speak?",
@@ -213,7 +233,7 @@ VARIABLES = [
          values=[("0", "Repeated without attribution or challenge."),
                  ("1", "Attributed but not tested."),
                  ("2", "Counter-sourced: someone else is given space to dispute it."),
-                 ("3", "Independently verified or checked against evidence by the outlet itself.")]),
+                 ("3", "Checked against evidence by the outlet itself, or contradicted in the outlet's own voice.")]),
     dict(name="official_claim_contradicted", tier="extended", lom="nominal",
          question="Does the item state that an official claim is inaccurate?",
          rule="Separate from treatment: an outlet can counter-source without concluding anything.",
