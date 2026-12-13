@@ -14,11 +14,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import vars as V  # noqa: E402
 
-DEFAULT_VERSION = "Version 0.2, 24 November 2026."
+DEFAULT_VERSION = "Version 0.4, 13 December 2026."
 
 INTRO = (
     "The unit of analysis is the news item. One row per in-sample item in the `coding` sheet, "
-    "one row per retrieved item in `register`.\n\n"
+    "one row per retrieved item in `register`. In-sample items are news items with `sample_role` "
+    "core, from the seven outlets searched in library databases (New York Times, Washington Post, "
+    "Wall Street Journal, CNN, Star Tribune, St. Paul Pioneer Press, MinnPost). Opinion pieces and "
+    "context items are registered and counted, not coded.\n\n"
     "A code you cannot apply from the text alone is a code that needs rewriting. Where you had "
     "to decide rather than read off, set `flag_adjudication` to yes and say why in `coder_notes`: "
     "those flags are where the instrument gets improved between the pilot and the full run."
@@ -83,7 +86,8 @@ def build(version):
     doc += [variable(v) for v in core]
     if carin:
         doc += ["## Deservingness criteria (CARIN)", V.CARIN_NOTE,
-                "Three variables per criterion: present, direction and voice. The criteria follow "
+                "Four variables per criterion: a favourable judgement and its voice, an unfavourable "
+                "judgement and its voice. The criteria follow "
                 "van Oorschot (2000, 2006); their application to news content follows De Coninck "
                 "and Steeman (2026)."]
         doc += [variable(v) for v in carin]
