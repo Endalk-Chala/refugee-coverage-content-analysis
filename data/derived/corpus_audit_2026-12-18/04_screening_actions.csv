@@ -1,0 +1,163 @@
+unified_id,case,corpus_role,window,availability,action,reason
+ARL-U0001,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0002,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0003,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0004,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0007,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0016,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0018,afrikaner,core_extension,no,not_found_in_supplied_archives,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0034,afrikaner,review,no,historical_retrieval_log_only,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0040,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0041,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0042,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0043,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0051,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0053,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0054,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0055,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0056,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0066,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0071,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0075,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0076,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0077,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0078,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0080,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0081,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0084,parris,core_in_window,yes,approved_packet_verified,retain_approved_flag_conflict,Prior investigator approval controls the frozen packet; conflict retained for audit.
+ARL-U0086,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0087,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0088,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0089,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0090,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0091,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0092,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0093,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0094,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0095,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0096,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0097,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0098,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0099,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0100,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0101,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0102,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0103,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0104,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0105,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0106,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0107,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0115,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0116,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0117,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0118,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0120,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0122,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0129,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0130,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0131,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0132,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0133,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0134,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0135,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0136,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0138,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0139,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0140,parris,core_in_window,yes,approved_packet_verified,retain_approved_flag_conflict,Prior investigator approval controls the frozen packet; conflict retained for audit.
+ARL-U0141,parris,core_in_window,yes,not_found_in_supplied_archives,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0144,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0145,,discovery,unknown,not_found_in_supplied_archives,confirm_case_date_and_text,Unmatched discovery hit; verify metadata and text before inclusion.
+ARL-U0146,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0150,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0151,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0156,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0165,parris,core_extension,no,approved_packet_verified,retain_approved_flag_conflict,Prior investigator approval controls the frozen packet; conflict retained for audit.
+ARL-U0167,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0168,afrikaner,context_in_window,yes,local_filename_match,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0170,afrikaner,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0171,afrikaner,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0175,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0182,afrikaner,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0185,afrikaner,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0191,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0199,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0201,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0202,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0204,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0205,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0206,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0208,parris,core_in_window,yes,not_found_in_supplied_archives,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0209,afrikaner,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0212,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0234,afrikaner,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0235,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0237,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0242,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0243,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0244,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0246,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0249,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0250,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0251,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0252,parris,core_in_window,yes,not_found_in_supplied_archives,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0253,parris,core_in_window,yes,not_found_in_supplied_archives,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0255,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0257,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0258,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0259,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0261,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0265,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0266,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0267,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0268,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0270,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0272,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0273,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0274,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0275,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0277,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0280,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0282,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0285,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0287,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0288,afrikaner,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0292,afrikaner,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0293,afrikaner,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0314,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0328,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0341,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0345,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0355,parris,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0358,parris,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0359,parris,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0360,parris,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0362,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0363,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0366,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0373,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0381,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0434,parris,review,yes,historical_retrieval_log_only,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0437,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0445,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0452,parris,review,no,not_found_in_supplied_archives,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0482,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0484,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0485,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0486,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0487,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0488,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0499,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0502,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0505,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0508,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0527,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0532,parris,review,yes,not_found_in_supplied_archives,retrieve_fulltext_and_screen,Conflicting or incomplete source labels; headline alone cannot establish eligibility.
+ARL-U0638,afrikaner,context_in_window,yes,local_filename_match,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0694,afrikaner,opinion_in_window,yes,local_filename_match,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0701,parris,context_in_window,yes,local_filename_match,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0708,afrikaner,opinion_extension,no,local_filename_match,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0710,afrikaner,review,no,local_filename_match,hold_outside_original_window,Confirmed date outside documented window; retain for possible extension only.
+ARL-U0715,parris,core_in_window,yes,approved_packet_verified,retain_approved_flag_conflict,Prior investigator approval controls the frozen packet; conflict retained for audit.
+ARL-U0716,afrikaner,context_extension,no,local_filename_match,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0728,afrikaner,opinion_extension,no,local_filename_match,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.
+ARL-U0739,afrikaner,opinion_extension,no,local_filename_match,retain_provisional_role_flag_conflict,An existing classification or corroborated reassignment controls provisionally; verify against text before expanded-sample coding.

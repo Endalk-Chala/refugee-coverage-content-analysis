@@ -1,0 +1,296 @@
+item_id,packet_decision,phase,has_text,original_packet_set
+WP-P-025,approved_core,training,yes,training
+WP-A-135,approved_core,training,yes,training
+PP-P-004,approved_core,training,yes,training
+NYT-A-120,approved_core,training,yes,training
+WP-A-005,approved_core,training,yes,training
+PP-P-002,approved_core,training,yes,training
+STRIB-P-045,approved_core,training,yes,training
+STRIB-A-007,approved_core,training,yes,training
+NYT-A-091,approved_core,training,yes,training
+WP-P-018,approved_core,training,yes,training
+WP-A-096,approved_core,reliability,yes,reliability sample
+NYT-A-076,approved_core,main,yes,main sample
+NYT-A-103,approved_core,main,yes,main sample
+NYT-P-021,approved_core,main,yes,main sample
+NYT-A-073,approved_core,main,yes,main sample
+NYT-A-097,approved_core,main,yes,main sample
+NYT-A-179,approved_core,main,yes,main sample
+WP-A-107,approved_core,main,yes,main sample
+WP-A-073,approved_core,reliability,yes,reliability sample
+WSJ-A-007,approved_core,reliability,yes,reliability sample
+NYT-A-053,approved_core,reliability,yes,reliability sample
+WP-A-031,approved_core,main,yes,main sample
+PP-A-004,approved_core,reliability,yes,reliability sample
+NYT-A-188,approved_core,main,yes,main sample
+NYT-A-001,approved_core,reliability,yes,reliability sample
+NYT-A-014,approved_core,main,yes,main sample
+PP-P-009,approved_core,main,yes,main sample
+PP-A-001,approved_core,reliability,yes,reliability sample
+NYT-P-077,approved_core,reliability,yes,reliability sample
+WSJ-A-014,approved_core,reliability,yes,reliability sample
+NYT-A-078,approved_core,reliability,yes,reliability sample
+WP-A-123,approved_core,main,yes,main sample
+WP-A-016,approved_core,reliability,yes,reliability sample
+NYT-P-038,approved_core,main,yes,main sample
+NYT-A-114,approved_core,main,yes,main sample
+NYT-A-048,approved_core,main,yes,main sample
+NYT-P-060,approved_core,reliability,yes,reliability sample
+NYT-A-172,approved_core,reliability,yes,reliability sample
+NYT-A-113,approved_core,reliability,yes,reliability sample
+NYT-P-058,approved_core,main,yes,main sample
+WP-A-007,approved_core,reliability,yes,reliability sample
+NYT-A-142,approved_core,reliability,yes,reliability sample
+PP-P-015,approved_core,reliability,yes,reliability sample
+CNN-A-013,approved_core,reliability,yes,reliability sample
+NYT-A-054,approved_core,reliability,yes,reliability sample
+WP-A-001,approved_core,reliability,yes,reliability sample
+NYT-A-127,approved_core,reliability,yes,reliability sample
+NYT-A-173,approved_core,reliability,yes,reliability sample
+WP-A-068,approved_core,reliability,yes,reliability sample
+STRIB-P-006,approved_core,reliability,yes,reliability sample
+NYT-A-010,approved_core,main,yes,main sample
+NYT-A-168,approved_core,reliability,yes,reliability sample
+NYT-A-150,approved_core,main,yes,main sample
+WP-A-029,approved_core,main,yes,main sample
+STRIB-P-044,approved_core,reliability,yes,reliability sample
+NYT-A-051,approved_core,reliability,yes,reliability sample
+NYT-A-081,approved_core,main,yes,main sample
+CNN-A-007,approved_core,reliability,yes,reliability sample
+WP-A-009,approved_core,main,yes,main sample
+NYT-A-131,approved_core,reliability,yes,reliability sample
+NYT-A-187,approved_core,main,yes,main sample
+STRIB-P-028,approved_core,main,yes,main sample
+WSJ-A-005,approved_core,main,yes,main sample
+WP-A-050,approved_core,main,yes,main sample
+WP-A-034,approved_core,reliability,yes,reliability sample
+NYT-A-018,approved_core,reliability,yes,reliability sample
+NYT-A-210,approved_core,main,yes,main sample
+CNN-A-002,approved_core,main,yes,main sample
+WP-P-036,approved_core,reliability,yes,reliability sample
+WP-A-064,approved_core,main,yes,main sample
+WP-A-052,approved_core,main,yes,main sample
+NYT-A-064,approved_core,reliability,yes,reliability sample
+WP-A-028,approved_core,main,yes,main sample
+PP-A-003,approved_core,reliability,yes,reliability sample
+WP-A-057,approved_core,reliability,yes,reliability sample
+NYT-A-047,approved_core,main,yes,main sample
+CNN-P-015,approved_core,reliability,yes,reliability sample
+NYT-A-146,approved_core,main,yes,main sample
+CNN-A-010,approved_core,reliability,yes,reliability sample
+WP-A-012,approved_core,main,yes,main sample
+WP-A-090,approved_core,reliability,yes,reliability sample
+WP-A-082,approved_core,reliability,yes,reliability sample
+NYT-A-027,approved_core,main,yes,main sample
+CNN-P-002,approved_core,main,yes,main sample
+CNN-A-003,approved_core,main,yes,main sample
+CNN-P-001,approved_core,reliability,yes,reliability sample
+NYT-A-031,approved_core,main,yes,main sample
+WP-A-116,approved_core,reliability,yes,reliability sample
+NYT-A-175,approved_core,reliability,yes,reliability sample
+NYT-A-093,approved_core,main,yes,main sample
+NYT-A-197,approved_core,reliability,yes,reliability sample
+CNN-A-006,approved_core,reliability,yes,reliability sample
+NYT-A-036,approved_core,reliability,yes,reliability sample
+WP-A-139,approved_core,reliability,yes,reliability sample
+STRIB-P-032,approved_core,main,yes,main sample
+WP-A-059,approved_core,main,yes,main sample
+STRIB-P-038,approved_core,reliability,yes,reliability sample
+WP-A-020,approved_core,reliability,yes,reliability sample
+WSJ-P-027,approved_core,main,yes,main sample
+NYT-A-202,approved_core,reliability,yes,reliability sample
+NYT-A-159,approved_core,reliability,yes,reliability sample
+NYT-A-006,context,,yes,Context: U.S.-South Africa relations
+NYT-A-011,context,,yes,Context: U.S.-South Africa relations
+NYT-A-012,context,,yes,Context: U.S.-South Africa relations
+NYT-A-017,context,,yes,Context: U.S.-South Africa relations
+NYT-A-023,context,,yes,Context: U.S.-South Africa relations
+NYT-A-067,context,,yes,Context: broader politics
+NYT-A-094,opinion,,yes,Opinion set
+NYT-A-100,context,,yes,Context: broader politics
+NYT-A-106,context,,yes,Context: broader politics
+NYT-A-110,context,,yes,Context: broader politics
+NYT-A-118,opinion,,yes,Opinion set
+NYT-A-137,context,,yes,Context set
+NYT-A-160,context,,yes,Context: U.S.-South Africa relations
+NYT-A-161,opinion,,yes,Opinion set
+NYT-A-184,context,,yes,Context: broader politics
+NYT-A-186,context,,yes,Context: U.S.-South Africa relations
+NYT-A-193,opinion,,yes,Opinion set
+NYT-A-200,opinion,,yes,Opinion set
+NYT-A-204,opinion,,yes,Opinion set
+WSJ-A-001,context,,yes,Context: other refugee policy
+WSJ-A-002,context,,yes,Context: U.S.-South Africa relations
+WSJ-A-009,context,,yes,Context: broader politics
+WSJ-A-010,opinion,,yes,Opinion set
+WSJ-A-012,context,,yes,Context: other refugee policy
+WSJ-A-016,context,,yes,Context: U.S.-South Africa relations
+WSJ-A-019,context,,yes,Context: U.S.-South Africa relations
+WSJ-A-021,opinion,,yes,Opinion set
+WSJ-A-023,context,,yes,Context: U.S.-South Africa relations
+WP-A-003,opinion,,yes,Opinion set
+WP-A-013,context,,yes,Context: broader politics
+WP-A-036,opinion,,yes,Opinion set
+WP-A-038,opinion,,yes,Opinion set
+WP-A-040,opinion,,yes,Opinion set
+WP-A-042,opinion,,yes,Opinion set
+WP-A-044,opinion,,yes,Opinion set
+WP-A-048,context,,yes,Context: U.S.-South Africa relations
+WP-A-062,context,,yes,Context: broader politics
+WP-A-066,opinion,,yes,Opinion set
+WP-A-071,context,,yes,Context: broader politics
+WP-A-075,opinion,,yes,Opinion set
+WP-A-077,opinion,,yes,Opinion set
+WP-A-078,context,,yes,Context: broader politics
+WP-A-085,opinion,,yes,Opinion set
+WP-A-088,opinion,,yes,Opinion set
+WP-A-092,context,,yes,Context: broader politics
+WP-A-094,opinion,,yes,Opinion set
+WP-A-103,context,,yes,Context: broader politics
+WP-A-118,opinion,,yes,Opinion set
+WP-A-127,opinion,,yes,Opinion set
+WP-A-133,context,,yes,Context: broader politics
+STRIB-A-001,opinion,,yes,Opinion set
+STRIB-A-002,opinion,,yes,Opinion set
+STRIB-A-003,opinion,,yes,Opinion set
+STRIB-A-004,opinion,,yes,Opinion set
+STRIB-A-005,opinion,,yes,Opinion set
+STRIB-A-009,context,,yes,Context: other refugee policy
+STRIB-A-012,opinion,,yes,Opinion set
+STRIB-A-014,opinion,,yes,Opinion set
+STRIB-A-017,opinion,,yes,Opinion set
+CNN-A-001,context,,yes,Context: U.S.-South Africa relations
+CNN-A-008,context,,yes,Context: U.S.-South Africa relations
+CNN-A-012,context,,yes,Context: broader politics
+MP-A-001,opinion,,yes,Opinion set
+CNN-A-015,opinion,,yes,Opinion set
+CNN-A-016,opinion,,yes,Opinion set
+CNN-A-017,opinion,,yes,Opinion set
+CNN-A-021,opinion,,yes,Opinion set
+NYT-P-004,context,,no,Context: Minnesota enforcement
+NYT-P-006,context,,no,Context: other refugee policy
+NYT-P-007,context,,no,Context: Minnesota enforcement
+NYT-P-008,context,,no,Context: Minnesota enforcement
+NYT-P-009,opinion,,no,Opinion set
+NYT-P-014,opinion,,no,Opinion set
+NYT-P-015,context,,no,Context: Minnesota enforcement
+NYT-P-016,context,,no,Context: Minnesota enforcement
+NYT-P-018,context,,no,Context: Minnesota enforcement
+NYT-P-020,context,,no,Context: Minnesota enforcement
+NYT-P-031,context,,no,Context: Minnesota enforcement
+NYT-P-033,context,,no,Context: Minnesota enforcement
+NYT-P-036,context,,no,Context: Minnesota enforcement
+NYT-P-039,context,,no,Context: Minnesota enforcement
+NYT-P-045,context,,no,Context: Minnesota enforcement
+NYT-P-050,opinion,,no,Opinion set
+NYT-P-051,context,,no,Context: Minnesota enforcement
+NYT-P-056,opinion,,no,Opinion set
+NYT-P-057,context,,no,Context: Minnesota enforcement
+NYT-P-062,context,,no,Context: Minnesota enforcement
+NYT-P-063,context,,no,Context: Minnesota enforcement
+NYT-P-068,opinion,,no,Opinion set
+NYT-P-069,context,,no,Context: Minnesota enforcement
+NYT-P-070,opinion,,no,Opinion set
+NYT-P-075,opinion,,no,Opinion set
+NYT-P-083,opinion,,no,Opinion set
+NYT-P-088,context,,no,Context: Minnesota enforcement
+NYT-P-092,context,,no,Context: Minnesota enforcement
+NYT-P-094,opinion,,no,Opinion set
+NYT-P-095,opinion,,no,Opinion set
+NYT-P-098,context,,no,Context: Minnesota enforcement
+NYT-P-101,context,,no,Context: Minnesota enforcement
+NYT-P-102,context,,no,Context: other refugee policy
+NYT-P-112,opinion,,no,Opinion set
+NYT-P-113,context,,no,Context: Minnesota enforcement
+NYT-P-118,context,,no,Context: Minnesota enforcement
+NYT-P-121,context,,no,Context: Minnesota enforcement
+NYT-P-124,opinion,,no,Opinion set
+NYT-P-127,context,,no,Context: Minnesota enforcement
+NYT-P-130,context,,no,Context: Minnesota enforcement
+NYT-P-134,context,,no,Context: other refugee policy
+NYT-P-137,opinion,,no,Opinion set
+NYT-P-138,context,,no,Context: Minnesota enforcement
+NYT-P-141,context,,no,Context: Minnesota enforcement
+NYT-P-143,context,,no,Context: Minnesota enforcement
+NYT-P-147,context,,no,Context: Minnesota enforcement
+STRIB-P-002,opinion,,yes,Opinion set
+STRIB-P-004,context,,yes,Context: Minnesota enforcement
+STRIB-P-005,opinion,,yes,Opinion set
+STRIB-P-008,context,,yes,Context: Minnesota enforcement
+STRIB-P-010,opinion,,yes,Opinion set
+STRIB-P-017,context,,yes,Context: Minnesota enforcement
+STRIB-P-018,context,,yes,Context: Minnesota enforcement
+STRIB-P-020,context,,yes,Context: Minnesota enforcement
+STRIB-P-021,context,,yes,Context: Minnesota enforcement
+STRIB-P-024,context,,yes,Context: Minnesota enforcement
+STRIB-P-027,context,,yes,Context: Minnesota enforcement
+STRIB-P-030,context,,yes,Context: Minnesota enforcement
+STRIB-P-031,context,,yes,Context: Minnesota enforcement
+STRIB-P-033,context,,yes,Context: Minnesota enforcement
+STRIB-P-034,context,,yes,Context: Minnesota enforcement
+STRIB-P-035,context,,yes,Context: Minnesota enforcement
+STRIB-P-036,context,,yes,Context: Minnesota enforcement
+STRIB-P-037,context,,yes,Context: Minnesota enforcement
+STRIB-P-039,context,,yes,Context: Minnesota enforcement
+STRIB-P-040,context,,yes,Context: Minnesota enforcement
+STRIB-P-042,context,,yes,Context: Minnesota enforcement
+STRIB-P-043,context,,yes,Context: Minnesota enforcement
+STRIB-P-046,context,,yes,Context: Minnesota enforcement
+STRIB-P-047,opinion,,yes,Opinion set
+STRIB-P-048,context,,yes,Context: Minnesota enforcement
+WSJ-P-007,context,,yes,Context: Minnesota enforcement
+WSJ-P-009,opinion,,yes,Opinion set
+WSJ-P-013,context,,yes,Context: Minnesota enforcement
+WSJ-P-014,context,,yes,Context: other refugee policy
+WSJ-P-020,context,,yes,Context: Minnesota enforcement
+WSJ-P-023,context,,yes,Context: Minnesota enforcement
+WSJ-P-029,context,,yes,Context: Minnesota enforcement
+WSJ-P-032,context,,yes,Context: Minnesota enforcement
+WSJ-P-035,context,,yes,Context: Minnesota enforcement
+WP-P-001,context,,yes,Context: other refugee policy
+WP-P-004,context,,yes,Context: other refugee policy
+WP-P-006,context,,yes,Context: other refugee policy
+WP-P-010,opinion,,yes,Opinion set
+WP-P-012,context,,yes,Context: Minnesota enforcement
+WP-P-014,context,,yes,Context: Minnesota enforcement
+WP-P-016,context,,yes,Context: other refugee policy
+WP-P-020,context,,yes,Context: Minnesota enforcement
+WP-P-022,context,,yes,Context: Minnesota enforcement
+WP-P-023,context,,yes,Context: Minnesota enforcement
+WP-P-040,context,,yes,Context: other refugee policy
+WP-P-046,context,,yes,Context: other refugee policy
+WP-P-050,context,,yes,Context: other refugee policy
+NYT-P-155,context,,yes,Context: other refugee policy
+NYT-P-162,context,,yes,Context: Minnesota enforcement
+NYT-P-163,context,,yes,Context: Minnesota enforcement
+NYT-P-164,context,,yes,Context: Minnesota enforcement
+NYT-P-165,context,,yes,Context: Minnesota enforcement
+NYT-P-173,context,,yes,Context: Minnesota enforcement
+PP-P-003,opinion,,yes,Opinion set
+PP-P-005,context,,yes,Context: Minnesota enforcement
+PP-P-006,context,,yes,Context: Minnesota enforcement
+PP-P-007,context,,yes,Context: Minnesota enforcement
+PP-P-008,context,,yes,Context: Minnesota enforcement
+PP-P-010,context,,yes,Context: Minnesota enforcement
+PP-P-011,context,,yes,Context: Minnesota enforcement
+PP-P-012,context,,yes,Context: Minnesota enforcement
+PP-P-014,context,,yes,Context: Minnesota enforcement
+PP-P-016,opinion,,yes,Opinion set
+CNN-P-003,opinion,,yes,Opinion set
+CNN-P-004,context,,yes,Context: other refugee policy
+CNN-P-005,context,,yes,Context: Minnesota enforcement
+CNN-P-006,context,,yes,Context: other refugee policy
+CNN-P-007,context,,yes,Context: Minnesota enforcement
+CNN-P-009,context,,yes,Context: Minnesota enforcement
+CNN-P-010,context,,yes,Context: Minnesota enforcement
+CNN-P-011,context,,yes,Context: Minnesota enforcement
+CNN-P-012,context,,yes,Context: Minnesota enforcement
+CNN-P-014,context,,yes,Context: Minnesota enforcement
+MP-P-001,opinion,,yes,Opinion set
+MP-P-002,opinion,,yes,Opinion set
+MP-P-003,context,,yes,Context: Minnesota enforcement
+MP-P-005,context,,yes,Context: Minnesota enforcement
+MP-P-007,context,,yes,Context: other refugee policy
+MP-P-008,context,,yes,Context: Minnesota enforcement
+MP-P-009,context,,yes,Context: Minnesota enforcement
+MP-P-010,opinion,,yes,Opinion set

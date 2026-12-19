@@ -1,0 +1,484 @@
+record_a,record_b,rule
+PROQUEST-A-0001,PROQUEST-A-0002,same register story_id
+PROQUEST-A-0003,PROQUEST-A-0004,same register story_id
+PROQUEST-A-0008,PROQUEST-A-0009,same register story_id
+PROQUEST-A-0012,PROQUEST-A-0013,same register story_id
+PROQUEST-A-0014,PROQUEST-A-0015,same register story_id
+PROQUEST-A-0014,PROQUEST-A-0016,same register story_id
+PROQUEST-A-0018,PROQUEST-A-0019,same register story_id
+PROQUEST-A-0018,PROQUEST-A-0021,same register story_id
+PROQUEST-A-0005,PROQUEST-A-0025,same register story_id
+PROQUEST-A-0024,PROQUEST-A-0026,same register story_id
+PROQUEST-A-0027,PROQUEST-A-0030,same register story_id
+PROQUEST-A-0032,PROQUEST-A-0033,same register story_id
+PROQUEST-A-0032,PROQUEST-A-0034,same register story_id
+PROQUEST-A-0037,PROQUEST-A-0038,same register story_id
+PROQUEST-A-0039,PROQUEST-A-0040,same register story_id
+PROQUEST-A-0041,PROQUEST-A-0042,same register story_id
+PROQUEST-A-0036,PROQUEST-A-0043,same register story_id
+PROQUEST-A-0036,PROQUEST-A-0044,same register story_id
+PROQUEST-A-0041,PROQUEST-A-0045,same register story_id
+PROQUEST-A-0041,PROQUEST-A-0046,same register story_id
+PROQUEST-A-0047,PROQUEST-A-0050,same register story_id
+PROQUEST-A-0051,PROQUEST-A-0052,same register story_id
+PROQUEST-A-0055,PROQUEST-A-0056,same register story_id
+PROQUEST-A-0057,PROQUEST-A-0058,same register story_id
+PROQUEST-A-0047,PROQUEST-A-0059,same register story_id
+PROQUEST-A-0051,PROQUEST-A-0060,same register story_id
+PROQUEST-A-0054,PROQUEST-A-0061,same register story_id
+PROQUEST-A-0055,PROQUEST-A-0062,same register story_id
+PROQUEST-A-0055,PROQUEST-A-0063,same register story_id
+PROQUEST-A-0054,PROQUEST-A-0066,same register story_id
+PROQUEST-A-0064,PROQUEST-A-0068,same register story_id
+PROQUEST-A-0070,PROQUEST-A-0071,same register story_id
+PROQUEST-A-0070,PROQUEST-A-0072,same register story_id
+PROQUEST-A-0074,PROQUEST-A-0075,same register story_id
+PROQUEST-A-0076,PROQUEST-A-0077,same register story_id
+PROQUEST-A-0079,PROQUEST-A-0080,same register story_id
+PROQUEST-A-0082,PROQUEST-A-0083,same register story_id
+PROQUEST-A-0084,PROQUEST-A-0085,same register story_id
+PROQUEST-A-0076,PROQUEST-A-0087,same register story_id
+PROQUEST-A-0076,PROQUEST-A-0088,same register story_id
+PROQUEST-A-0082,PROQUEST-A-0089,same register story_id
+PROQUEST-A-0082,PROQUEST-A-0090,same register story_id
+PROQUEST-A-0091,PROQUEST-A-0092,same register story_id
+PROQUEST-A-0091,PROQUEST-A-0095,same register story_id
+PROQUEST-A-0093,PROQUEST-A-0096,same register story_id
+PROQUEST-A-0094,PROQUEST-A-0098,same register story_id
+PROQUEST-A-0097,PROQUEST-A-0099,same register story_id
+PROQUEST-A-0100,PROQUEST-A-0101,same register story_id
+PROQUEST-A-0100,PROQUEST-A-0102,same register story_id
+PROQUEST-A-0103,PROQUEST-A-0104,same register story_id
+PROQUEST-A-0106,PROQUEST-A-0107,same register story_id
+PROQUEST-A-0106,PROQUEST-A-0108,same register story_id
+PROQUEST-A-0110,PROQUEST-A-0111,same register story_id
+PROQUEST-A-0110,PROQUEST-A-0112,same register story_id
+PROQUEST-A-0114,PROQUEST-A-0115,same register story_id
+PROQUEST-A-0114,PROQUEST-A-0117,same register story_id
+PROQUEST-A-0118,PROQUEST-A-0119,same register story_id
+PROQUEST-A-0121,PROQUEST-A-0122,same register story_id
+PROQUEST-A-0120,PROQUEST-A-0124,same register story_id
+PROQUEST-A-0120,PROQUEST-A-0126,same register story_id
+PROQUEST-A-0127,PROQUEST-A-0128,same register story_id
+PROQUEST-A-0131,PROQUEST-A-0132,same register story_id
+PROQUEST-A-0131,PROQUEST-A-0133,same register story_id
+PROQUEST-A-0134,PROQUEST-A-0135,same register story_id
+PROQUEST-A-0136,PROQUEST-A-0138,same register story_id
+PROQUEST-A-0137,PROQUEST-A-0139,same register story_id
+PROQUEST-A-0140,PROQUEST-A-0141,same register story_id
+PROQUEST-A-0142,PROQUEST-A-0143,same register story_id
+PROQUEST-A-0144,PROQUEST-A-0145,same register story_id
+PROQUEST-A-0146,PROQUEST-A-0147,same register story_id
+PROQUEST-A-0148,PROQUEST-A-0149,same register story_id
+PROQUEST-A-0150,PROQUEST-A-0151,same register story_id
+PROQUEST-A-0150,PROQUEST-A-0152,same register story_id
+PROQUEST-A-0070,PROQUEST-A-0153,same register story_id
+PROQUEST-A-0070,PROQUEST-A-0154,same register story_id
+PROQUEST-A-0155,PROQUEST-A-0157,same register story_id
+PROQUEST-A-0155,PROQUEST-A-0158,same register story_id
+PROQUEST-A-0160,PROQUEST-A-0162,same register story_id
+PROQUEST-A-0163,PROQUEST-A-0164,same register story_id
+PROQUEST-A-0159,PROQUEST-A-0166,same register story_id
+PROQUEST-A-0168,PROQUEST-A-0169,same register story_id
+PROQUEST-A-0170,PROQUEST-A-0171,same register story_id
+PROQUEST-A-0173,PROQUEST-A-0174,same register story_id
+PROQUEST-A-0175,PROQUEST-A-0176,same register story_id
+PROQUEST-A-0177,PROQUEST-A-0178,same register story_id
+PROQUEST-A-0180,PROQUEST-A-0181,same register story_id
+PROQUEST-A-0179,PROQUEST-A-0183,same register story_id
+PROQUEST-A-0184,PROQUEST-A-0185,same register story_id
+PROQUEST-A-0190,PROQUEST-A-0191,same register story_id
+PROQUEST-A-0190,PROQUEST-A-0192,same register story_id
+PROQUEST-A-0193,PROQUEST-A-0194,same register story_id
+PROQUEST-A-0187,PROQUEST-A-0195,same register story_id
+PROQUEST-A-0187,PROQUEST-A-0196,same register story_id
+PROQUEST-A-0197,PROQUEST-A-0198,same register story_id
+PROQUEST-A-0197,PROQUEST-A-0199,same register story_id
+PROQUEST-A-0200,PROQUEST-A-0201,same register story_id
+PROQUEST-A-0202,PROQUEST-A-0203,same register story_id
+PROQUEST-A-0204,PROQUEST-A-0205,same register story_id
+PROQUEST-A-0207,PROQUEST-A-0208,same register story_id
+PROQUEST-A-0207,PROQUEST-A-0209,same register story_id
+PROQUEST-A-0210,PROQUEST-A-0212,same register story_id
+PROQUEST-A-0214,PROQUEST-A-0215,same register story_id
+PROQUEST-A-0217,PROQUEST-A-0218,same register story_id
+PROQUEST-A-0219,PROQUEST-A-0220,same register story_id
+PROQUEST-A-0222,PROQUEST-A-0223,same register story_id
+PROQUEST-A-0224,PROQUEST-A-0225,same register story_id
+PROQUEST-A-0228,PROQUEST-A-0229,same register story_id
+PROQUEST-A-0231,PROQUEST-A-0232,same register story_id
+PROQUEST-A-0233,PROQUEST-A-0234,same register story_id
+PROQUEST-A-0239,PROQUEST-A-0240,same register story_id
+PROQUEST-A-0241,PROQUEST-A-0242,same register story_id
+PROQUEST-A-0243,PROQUEST-A-0244,same register story_id
+PROQUEST-A-0245,PROQUEST-A-0246,same register story_id
+PROQUEST-A-0247,PROQUEST-A-0248,same register story_id
+PROQUEST-A-0247,PROQUEST-A-0249,same register story_id
+PROQUEST-A-0252,PROQUEST-A-0253,same register story_id
+PROQUEST-A-0254,PROQUEST-A-0255,same register story_id
+PROQUEST-A-0258,PROQUEST-A-0259,same register story_id
+PROQUEST-A-0264,PROQUEST-A-0265,same register story_id
+PROQUEST-A-0267,PROQUEST-A-0268,same register story_id
+PROQUEST-A-0269,PROQUEST-A-0270,same register story_id
+PROQUEST-A-0269,PROQUEST-A-0271,same register story_id
+PROQUEST-A-0272,PROQUEST-A-0273,same register story_id
+PROQUEST-A-0274,PROQUEST-A-0275,same register story_id
+PROQUEST-A-0276,PROQUEST-A-0277,same register story_id
+PROQUEST-A-0278,PROQUEST-A-0279,same register story_id
+PROQUEST-A-0280,PROQUEST-A-0281,same register story_id
+PROQUEST-A-0282,PROQUEST-A-0283,same register story_id
+PROQUEST-A-0284,PROQUEST-A-0285,same register story_id
+PROQUEST-A-0286,PROQUEST-A-0287,same register story_id
+PROQUEST-A-0288,PROQUEST-A-0289,same register story_id
+PROQUEST-A-0290,PROQUEST-A-0291,same register story_id
+PROQUEST-A-0295,PROQUEST-A-0296,same register story_id
+PROQUEST-A-0298,PROQUEST-A-0299,same register story_id
+PROQUEST-A-0300,PROQUEST-A-0301,same register story_id
+PROQUEST-A-0302,PROQUEST-A-0303,same register story_id
+PROQUEST-A-0304,PROQUEST-A-0305,same register story_id
+PROQUEST-A-0306,PROQUEST-A-0307,same register story_id
+PROQUEST-A-0309,PROQUEST-A-0310,same register story_id
+PROQUEST-A-0311,PROQUEST-A-0312,same register story_id
+PROQUEST-A-0313,PROQUEST-A-0314,same register story_id
+PROQUEST-A-0316,PROQUEST-A-0317,same register story_id
+PROQUEST-A-0318,PROQUEST-A-0319,same register story_id
+PROQUEST-A-0320,PROQUEST-A-0321,same register story_id
+PROQUEST-A-0323,PROQUEST-A-0324,same register story_id
+PROQUEST-A-0323,PROQUEST-A-0325,same register story_id
+PROQUEST-A-0326,PROQUEST-A-0327,same register story_id
+PROQUEST-A-0328,PROQUEST-A-0329,same register story_id
+PROQUEST-A-0330,PROQUEST-A-0331,same register story_id
+PROQUEST-A-0332,PROQUEST-A-0333,same register story_id
+PROQUEST-A-0334,PROQUEST-A-0335,same register story_id
+PROQUEST-A-0336,PROQUEST-A-0337,same register story_id
+PROQUEST-A-0336,PROQUEST-A-0338,same register story_id
+PROQUEST-A-0339,PROQUEST-A-0340,same register story_id
+PROQUEST-A-0341,PROQUEST-A-0342,same register story_id
+PROQUEST-A-0343,PROQUEST-A-0344,same register story_id
+PROQUEST-A-0345,PROQUEST-A-0346,same register story_id
+PROQUEST-A-0347,PROQUEST-A-0348,same register story_id
+PROQUEST-A-0349,PROQUEST-A-0350,same register story_id
+PROQUEST-A-0351,PROQUEST-A-0352,same register story_id
+PROQUEST-A-0354,PROQUEST-A-0355,same register story_id
+PROQUEST-A-0356,PROQUEST-A-0357,same register story_id
+PROQUEST-A-0358,PROQUEST-A-0359,same register story_id
+PROQUEST-A-0361,PROQUEST-A-0362,same register story_id
+PROQUEST-A-0363,PROQUEST-A-0364,same register story_id
+PROQUEST-A-0365,PROQUEST-A-0366,same register story_id
+PROQUEST-A-0367,PROQUEST-A-0368,same register story_id
+PROQUEST-A-0369,PROQUEST-A-0370,same register story_id
+PROQUEST-A-0371,PROQUEST-A-0372,same register story_id
+PROQUEST-A-0383,PROQUEST-A-0384,same register story_id
+PROQUEST-A-0383,PROQUEST-A-0385,same register story_id
+PROQUEST-A-0386,PROQUEST-A-0387,same register story_id
+PROQUEST-A-0386,PROQUEST-A-0388,same register story_id
+PROQUEST-A-0389,PROQUEST-A-0390,same register story_id
+PROQUEST-A-0392,PROQUEST-A-0393,same register story_id
+PROQUEST-P-0001,PROQUEST-P-0002,same register story_id
+PROQUEST-P-0004,PROQUEST-P-0005,same register story_id
+PROQUEST-P-0007,PROQUEST-P-0010,same register story_id
+PROQUEST-P-0009,PROQUEST-P-0011,same register story_id
+PROQUEST-P-0006,PROQUEST-P-0013,same register story_id
+PROQUEST-P-0016,PROQUEST-P-0017,same register story_id
+PROQUEST-P-0018,PROQUEST-P-0019,same register story_id
+PROQUEST-P-0022,PROQUEST-P-0023,same register story_id
+PROQUEST-P-0018,PROQUEST-P-0026,same register story_id
+PROQUEST-P-0018,PROQUEST-P-0027,same register story_id
+PROQUEST-P-0020,PROQUEST-P-0028,same register story_id
+PROQUEST-P-0020,PROQUEST-P-0029,same register story_id
+PROQUEST-P-0021,PROQUEST-P-0030,same register story_id
+PROQUEST-P-0033,PROQUEST-P-0034,same register story_id
+PROQUEST-P-0033,PROQUEST-P-0035,same register story_id
+PROQUEST-P-0036,PROQUEST-P-0037,same register story_id
+PROQUEST-P-0041,PROQUEST-P-0042,same register story_id
+PROQUEST-P-0039,PROQUEST-P-0044,same register story_id
+PROQUEST-P-0046,PROQUEST-P-0047,same register story_id
+PROQUEST-P-0045,PROQUEST-P-0048,same register story_id
+PROQUEST-P-0045,PROQUEST-P-0049,same register story_id
+PROQUEST-P-0051,PROQUEST-P-0052,same register story_id
+PROQUEST-P-0050,PROQUEST-P-0054,same register story_id
+PROQUEST-P-0041,PROQUEST-P-0055,same register story_id
+PROQUEST-A-0163,PROQUEST-P-0058,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0058,PROQUEST-P-0059,same register story_id
+PROQUEST-P-0061,PROQUEST-P-0064,same register story_id
+PROQUEST-P-0065,PROQUEST-P-0066,same register story_id
+PROQUEST-P-0068,PROQUEST-P-0071,same register story_id
+PROQUEST-P-0056,PROQUEST-P-0072,same register story_id
+PROQUEST-P-0073,PROQUEST-P-0074,same register story_id
+PROQUEST-P-0075,PROQUEST-P-0076,same register story_id
+PROQUEST-P-0078,PROQUEST-P-0079,same register story_id
+PROQUEST-P-0077,PROQUEST-P-0080,same register story_id
+PROQUEST-A-0167,PROQUEST-P-0080,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0081,PROQUEST-P-0082,same register story_id
+PROQUEST-P-0083,PROQUEST-P-0084,same register story_id
+PROQUEST-P-0085,PROQUEST-P-0086,same register story_id
+PROQUEST-P-0085,PROQUEST-P-0087,same register story_id
+PROQUEST-P-0088,PROQUEST-P-0090,same register story_id
+PROQUEST-P-0089,PROQUEST-P-0091,same register story_id
+PROQUEST-P-0092,PROQUEST-P-0093,same register story_id
+PROQUEST-P-0095,PROQUEST-P-0096,same register story_id
+PROQUEST-P-0094,PROQUEST-P-0097,same register story_id
+PROQUEST-P-0098,PROQUEST-P-0099,same register story_id
+PROQUEST-P-0102,PROQUEST-P-0103,same register story_id
+PROQUEST-P-0102,PROQUEST-P-0104,same register story_id
+PROQUEST-P-0105,PROQUEST-P-0106,same register story_id
+PROQUEST-P-0108,PROQUEST-P-0109,same register story_id
+PROQUEST-P-0107,PROQUEST-P-0110,same register story_id
+PROQUEST-P-0108,PROQUEST-P-0111,same register story_id
+PROQUEST-P-0113,PROQUEST-P-0114,same register story_id
+PROQUEST-P-0113,PROQUEST-P-0115,same register story_id
+PROQUEST-P-0116,PROQUEST-P-0117,same register story_id
+PROQUEST-P-0118,PROQUEST-P-0120,same register story_id
+PROQUEST-P-0121,PROQUEST-P-0122,same register story_id
+PROQUEST-P-0124,PROQUEST-P-0126,same register story_id
+PROQUEST-P-0127,PROQUEST-P-0128,same register story_id
+PROQUEST-P-0127,PROQUEST-P-0129,same register story_id
+PROQUEST-P-0130,PROQUEST-P-0131,same register story_id
+PROQUEST-P-0130,PROQUEST-P-0132,same register story_id
+PROQUEST-P-0134,PROQUEST-P-0135,same register story_id
+PROQUEST-P-0134,PROQUEST-P-0136,same register story_id
+PROQUEST-P-0137,PROQUEST-P-0139,same register story_id
+PROQUEST-P-0138,PROQUEST-P-0140,same register story_id
+PROQUEST-P-0144,PROQUEST-P-0145,same register story_id
+PROQUEST-P-0144,PROQUEST-P-0146,same register story_id
+PROQUEST-P-0147,PROQUEST-P-0148,same register story_id
+PROQUEST-P-0147,PROQUEST-P-0149,same register story_id
+PROQUEST-P-0150,PROQUEST-P-0151,same register story_id
+PROQUEST-A-0391,PROQUEST-P-0153,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0163,PROQUEST-P-0178,same register story_id
+PROQUEST-P-0152,PROQUEST-P-0179,same register story_id
+PROQUEST-P-0164,PROQUEST-P-0180,same register story_id
+PROQUEST-P-0164,PROQUEST-P-0181,same register story_id
+PROQUEST-P-0162,PROQUEST-P-0182,same register story_id
+PROQUEST-P-0154,PROQUEST-P-0183,same register story_id
+PROQUEST-P-0165,PROQUEST-P-0184,same register story_id
+PROQUEST-P-0166,PROQUEST-P-0185,same register story_id
+PROQUEST-P-0173,PROQUEST-P-0186,same register story_id
+PROQUEST-P-0167,PROQUEST-P-0187,same register story_id
+PROQUEST-P-0174,PROQUEST-P-0188,same register story_id
+PROQUEST-P-0158,PROQUEST-P-0189,same register story_id
+PROQUEST-P-0170,PROQUEST-P-0190,same register story_id
+PROQUEST-P-0176,PROQUEST-P-0191,same register story_id
+PROQUEST-P-0177,PROQUEST-P-0192,same register story_id
+PROQUEST-P-0177,PROQUEST-P-0193,same register story_id
+PROQUEST-P-0195,PROQUEST-P-0200,same register story_id
+PROQUEST-P-0196,PROQUEST-P-0201,same register story_id
+PROQUEST-P-0197,PROQUEST-P-0202,same register story_id
+PROQUEST-P-0198,PROQUEST-P-0203,same register story_id
+PROQUEST-P-0199,PROQUEST-P-0204,same register story_id
+PROQUEST-P-0205,PROQUEST-P-0206,same register story_id
+PROQUEST-P-0205,PROQUEST-P-0207,same register story_id
+PROQUEST-P-0208,PROQUEST-P-0209,same register story_id
+PROQUEST-P-0208,PROQUEST-P-0210,same register story_id
+PROQUEST-P-0211,PROQUEST-P-0212,same register story_id
+PROQUEST-P-0213,PROQUEST-P-0214,same register story_id
+PROQUEST-P-0215,PROQUEST-P-0216,same register story_id
+PROQUEST-A-0224,PROQUEST-P-0218,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0218,PROQUEST-P-0220,same register story_id
+PROQUEST-P-0222,PROQUEST-P-0223,same register story_id
+PROQUEST-P-0224,PROQUEST-P-0225,same register story_id
+PROQUEST-P-0224,PROQUEST-P-0226,same register story_id
+PROQUEST-P-0227,PROQUEST-P-0228,same register story_id
+PROQUEST-P-0229,PROQUEST-P-0230,same register story_id
+PROQUEST-P-0231,PROQUEST-P-0232,same register story_id
+PROQUEST-P-0233,PROQUEST-P-0234,same register story_id
+PROQUEST-P-0237,PROQUEST-P-0238,same register story_id
+PROQUEST-P-0240,PROQUEST-P-0241,same register story_id
+PROQUEST-A-0326,PROQUEST-P-0242,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0243,PROQUEST-P-0244,same register story_id
+PROQUEST-P-0245,PROQUEST-P-0246,same register story_id
+PROQUEST-P-0247,PROQUEST-P-0248,same register story_id
+PROQUEST-P-0249,PROQUEST-P-0250,same register story_id
+PROQUEST-P-0251,PROQUEST-P-0252,same register story_id
+PROQUEST-P-0253,PROQUEST-P-0254,same register story_id
+PROQUEST-P-0255,PROQUEST-P-0256,same register story_id
+PROQUEST-P-0257,PROQUEST-P-0258,same register story_id
+PROQUEST-A-0339,PROQUEST-P-0259,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0259,PROQUEST-P-0260,same register story_id
+PROQUEST-P-0261,PROQUEST-P-0262,same register story_id
+PROQUEST-A-0343,PROQUEST-P-0263,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0264,PROQUEST-P-0265,same register story_id
+PROQUEST-P-0266,PROQUEST-P-0267,same register story_id
+PROQUEST-P-0269,PROQUEST-P-0270,same register story_id
+PROQUEST-P-0272,PROQUEST-P-0273,same register story_id
+PROQUEST-A-0356,PROQUEST-P-0274,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0274,PROQUEST-P-0275,same register story_id
+PROQUEST-A-0360,PROQUEST-P-0276,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0369,PROQUEST-P-0277,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0277,PROQUEST-P-0278,same register story_id
+PROQUEST-P-0279,PROQUEST-P-0280,same register story_id
+PROQUEST-A-0371,PROQUEST-P-0281,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0281,PROQUEST-P-0282,same register story_id
+PROQUEST-P-0283,PROQUEST-P-0284,same register story_id
+PROQUEST-P-0285,PROQUEST-P-0286,same register story_id
+PROQUEST-P-0287,PROQUEST-P-0288,same register story_id
+PROQUEST-P-0289,PROQUEST-P-0290,same register story_id
+PROQUEST-P-0295,PROQUEST-P-0296,same register story_id
+PROQUEST-P-0295,PROQUEST-P-0297,same register story_id
+PROQUEST-P-0298,PROQUEST-P-0299,same register story_id
+PROQUEST-P-0298,PROQUEST-P-0300,same register story_id
+PROQUEST-P-0305,PROQUEST-P-0306,same register story_id
+PROQUEST-P-0305,PROQUEST-P-0307,same register story_id
+PROQUEST-P-0305,PROQUEST-P-0308,same register story_id
+PROQUEST-P-0305,PROQUEST-P-0309,same register story_id
+PROQUEST-P-0310,PROQUEST-P-0311,same register story_id
+PROQUEST-P-0310,PROQUEST-P-0312,same register story_id
+PROQUEST-P-0313,PROQUEST-P-0314,same register story_id
+PROQUEST-P-0313,PROQUEST-P-0315,same register story_id
+PROQUEST-A-0412,PROQUEST-P-0333,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0413,PROQUEST-P-0338,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0415,PROQUEST-P-0347,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0416,PROQUEST-P-0357,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0402,MEDIACLOUD-A-0001,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0403,MEDIACLOUD-A-0003,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0423,MEDIACLOUD-A-0004,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0422,MEDIACLOUD-A-0005,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0404,MEDIACLOUD-A-0006,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0405,MEDIACLOUD-A-0007,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0406,MEDIACLOUD-A-0008,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0421,MEDIACLOUD-A-0009,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0420,MEDIACLOUD-A-0011,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0407,MEDIACLOUD-A-0013,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0419,MEDIACLOUD-A-0015,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0409,MEDIACLOUD-A-0017,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0410,MEDIACLOUD-A-0021,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0411,MEDIACLOUD-A-0022,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0412,MEDIACLOUD-A-0024,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0413,MEDIACLOUD-A-0027,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0414,MEDIACLOUD-A-0028,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0418,MEDIACLOUD-A-0029,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0415,MEDIACLOUD-A-0031,"exact outlet+headline, date within 3 days"
+MEDIACLOUD-A-0102,MEDIACLOUD-A-0103,"exact outlet+headline, date within 3 days"
+MEDIACLOUD-A-0024,MEDIACLOUD-P-0003,exact canonical URL
+PROQUEST-P-0334,MEDIACLOUD-P-0006,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0335,MEDIACLOUD-P-0007,"exact outlet+headline, date within 3 days"
+MEDIACLOUD-A-0026,MEDIACLOUD-P-0011,exact canonical URL
+PROQUEST-P-0337,MEDIACLOUD-P-0012,"exact outlet+headline, date within 3 days"
+MEDIACLOUD-A-0027,MEDIACLOUD-P-0014,exact canonical URL
+MEDIACLOUD-A-0030,MEDIACLOUD-P-0025,exact canonical URL
+PROQUEST-P-0343,MEDIACLOUD-P-0028,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0344,MEDIACLOUD-P-0029,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0346,MEDIACLOUD-P-0031,"exact outlet+headline, date within 3 days"
+MEDIACLOUD-A-0031,MEDIACLOUD-P-0033,exact canonical URL
+MEDIACLOUD-A-0032,MEDIACLOUD-P-0038,exact canonical URL
+MEDIACLOUD-A-0033,MEDIACLOUD-P-0050,exact canonical URL
+MEDIACLOUD-A-0037,MEDIACLOUD-P-0052,exact canonical URL
+MEDIACLOUD-P-0060,MEDIACLOUD-P-0061,"exact outlet+headline, date within 3 days"
+MEDIACLOUD-A-0070,MEDIACLOUD-P-0156,exact canonical URL
+MEDIACLOUD-A-0100,MEDIACLOUD-P-0183,exact canonical URL
+MEDIACLOUD-A-0126,MEDIACLOUD-P-0201,exact canonical URL
+MEDIACLOUD-A-0127,MEDIACLOUD-P-0205,exact canonical URL
+MEDIACLOUD-A-0128,MEDIACLOUD-P-0208,exact canonical URL
+MEDIACLOUD-A-0129,MEDIACLOUD-P-0211,exact canonical URL
+MEDIACLOUD-P-0215,MEDIACLOUD-P-0216,"exact outlet+headline, date within 3 days"
+MEDIACLOUD-A-0170,MEDIACLOUD-P-0235,exact canonical URL
+MEDIACLOUD-A-0182,MEDIACLOUD-P-0253,exact canonical URL
+MEDIACLOUD-A-0050,RETRIEVAL-X-0013,exact canonical URL
+MEDIACLOUD-A-0051,RETRIEVAL-X-0014,exact canonical URL
+MEDIACLOUD-A-0054,RETRIEVAL-X-0015,exact canonical URL
+MEDIACLOUD-A-0055,RETRIEVAL-X-0016,exact canonical URL
+MEDIACLOUD-A-0056,RETRIEVAL-X-0017,exact canonical URL
+MEDIACLOUD-A-0058,RETRIEVAL-X-0018,exact canonical URL
+MEDIACLOUD-A-0059,RETRIEVAL-X-0019,exact canonical URL
+MEDIACLOUD-A-0062,RETRIEVAL-X-0020,exact canonical URL
+MEDIACLOUD-A-0075,RETRIEVAL-X-0022,"exact outlet+headline, date within 3 days"
+MEDIACLOUD-A-0091,RETRIEVAL-X-0026,exact canonical URL
+MEDIACLOUD-A-0095,RETRIEVAL-X-0027,exact canonical URL
+MEDIACLOUD-A-0097,RETRIEVAL-X-0028,exact canonical URL
+MEDIACLOUD-A-0098,RETRIEVAL-X-0029,exact canonical URL
+MEDIACLOUD-A-0105,RETRIEVAL-X-0030,exact canonical URL
+MEDIACLOUD-A-0107,RETRIEVAL-X-0031,exact canonical URL
+MEDIACLOUD-A-0108,RETRIEVAL-X-0032,exact canonical URL
+MEDIACLOUD-A-0109,RETRIEVAL-X-0033,exact canonical URL
+MEDIACLOUD-A-0110,RETRIEVAL-X-0034,exact canonical URL
+MEDIACLOUD-A-0113,RETRIEVAL-X-0035,exact canonical URL
+MEDIACLOUD-A-0114,RETRIEVAL-X-0036,exact canonical URL
+MEDIACLOUD-A-0117,RETRIEVAL-X-0037,exact canonical URL
+MEDIACLOUD-A-0125,RETRIEVAL-X-0038,exact canonical URL
+MEDIACLOUD-A-0137,RETRIEVAL-X-0039,exact canonical URL
+MEDIACLOUD-A-0143,RETRIEVAL-X-0040,exact canonical URL
+MEDIACLOUD-P-0109,RETRIEVAL-X-0050,exact canonical URL
+MEDIACLOUD-P-0148,RETRIEVAL-X-0055,exact canonical URL
+MEDIACLOUD-A-0131,RETRIEVAL-X-0075,exact canonical URL
+RETRIEVAL-X-0047,DISCOVERY-X-0005,exact canonical URL
+RETRIEVAL-X-0012,DISCOVERY-X-0006,exact canonical URL
+RETRIEVAL-X-0010,DISCOVERY-X-0008,exact canonical URL
+RETRIEVAL-X-0006,DISCOVERY-X-0009,exact canonical URL
+RETRIEVAL-X-0005,DISCOVERY-X-0010,exact canonical URL
+RETRIEVAL-X-0009,DISCOVERY-X-0011,exact canonical URL
+RETRIEVAL-X-0004,DISCOVERY-X-0012,exact canonical URL
+RETRIEVAL-X-0003,DISCOVERY-X-0013,exact canonical URL
+RETRIEVAL-X-0011,DISCOVERY-X-0014,exact canonical URL
+MEDIACLOUD-A-0177,DISCOVERY-X-0015,exact canonical URL
+MEDIACLOUD-A-0137,DISCOVERY-X-0017,exact canonical URL
+MEDIACLOUD-A-0182,DISCOVERY-X-0018,exact canonical URL
+MEDIACLOUD-A-0184,DISCOVERY-X-0019,exact canonical URL
+MEDIACLOUD-A-0160,DISCOVERY-X-0020,exact canonical URL
+MEDIACLOUD-A-0158,DISCOVERY-X-0021,exact canonical URL
+MEDIACLOUD-A-0178,DISCOVERY-X-0022,exact canonical URL
+MEDIACLOUD-A-0140,DISCOVERY-X-0023,exact canonical URL
+MEDIACLOUD-A-0143,DISCOVERY-X-0024,exact canonical URL
+MEDIACLOUD-A-0173,DISCOVERY-X-0025,exact canonical URL
+MEDIACLOUD-A-0109,DISCOVERY-X-0026,exact canonical URL
+MEDIACLOUD-A-0110,DISCOVERY-X-0027,exact canonical URL
+MEDIACLOUD-A-0114,DISCOVERY-X-0028,exact canonical URL
+MEDIACLOUD-A-0107,DISCOVERY-X-0029,exact canonical URL
+MEDIACLOUD-A-0117,DISCOVERY-X-0030,exact canonical URL
+MEDIACLOUD-A-0113,DISCOVERY-X-0031,exact canonical URL
+MEDIACLOUD-A-0108,DISCOVERY-X-0032,exact canonical URL
+MEDIACLOUD-A-0125,DISCOVERY-X-0033,exact canonical URL
+MEDIACLOUD-A-0131,DISCOVERY-X-0034,exact canonical URL
+MEDIACLOUD-A-0105,DISCOVERY-X-0035,exact canonical URL
+MEDIACLOUD-A-0097,DISCOVERY-X-0036,exact canonical URL
+MEDIACLOUD-A-0095,DISCOVERY-X-0037,exact canonical URL
+MEDIACLOUD-A-0091,DISCOVERY-X-0038,exact canonical URL
+MEDIACLOUD-A-0098,DISCOVERY-X-0039,exact canonical URL
+RETRIEVAL-X-0045,DISCOVERY-X-0044,exact canonical URL
+RETRIEVAL-X-0046,DISCOVERY-X-0045,exact canonical URL
+RETRIEVAL-X-0044,DISCOVERY-X-0046,exact canonical URL
+RETRIEVAL-X-0043,DISCOVERY-X-0047,exact canonical URL
+RETRIEVAL-X-0042,DISCOVERY-X-0048,exact canonical URL
+RETRIEVAL-X-0063,DISCOVERY-X-0049,exact canonical URL
+RETRIEVAL-X-0066,DISCOVERY-X-0050,exact canonical URL
+RETRIEVAL-X-0073,DISCOVERY-X-0052,exact canonical URL
+RETRIEVAL-X-0062,DISCOVERY-X-0057,exact canonical URL
+RETRIEVAL-X-0068,DISCOVERY-X-0058,exact canonical URL
+RETRIEVAL-X-0076,DISCOVERY-X-0059,exact canonical URL
+RETRIEVAL-X-0001,DISCOVERY-X-0060,exact canonical URL
+RETRIEVAL-X-0007,DISCOVERY-X-0061,exact canonical URL
+RETRIEVAL-X-0008,DISCOVERY-X-0062,exact canonical URL
+RETRIEVAL-X-0002,DISCOVERY-X-0063,exact canonical URL
+MEDIACLOUD-A-0156,DISCOVERY-X-0064,exact canonical URL
+PROQUEST-A-0043,DISCOVERY-X-0065,exact canonical URL
+PROQUEST-A-0021,DISCOVERY-X-0067,exact canonical URL
+PROQUEST-A-0016,DISCOVERY-X-0068,exact canonical URL
+PROQUEST-A-0126,DISCOVERY-X-0069,exact canonical URL
+PROQUEST-A-0152,DISCOVERY-X-0070,exact canonical URL
+PROQUEST-P-0038,DISCOVERY-X-0072,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0164,DISCOVERY-X-0073,exact canonical URL
+PROQUEST-P-0060,DISCOVERY-X-0074,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0258,DISCOVERY-X-0079,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0320,DISCOVERY-X-0082,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0245,DISCOVERY-X-0083,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0339,DISCOVERY-X-0084,"exact outlet+headline, date within 3 days"
+PROQUEST-P-0266,DISCOVERY-X-0085,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0176,DISCOVERY-X-0108,exact canonical URL
+PROQUEST-A-0183,DISCOVERY-X-0109,exact canonical URL
+PROQUEST-A-0188,DISCOVERY-X-0110,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0196,DISCOVERY-X-0111,exact canonical URL
+PROQUEST-A-0166,DISCOVERY-X-0112,exact canonical URL
+PROQUEST-A-0104,DISCOVERY-X-0113,exact canonical URL
+PROQUEST-A-0143,DISCOVERY-X-0114,exact canonical URL
+PROQUEST-A-0373,DISCOVERY-X-0119,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0239,DISCOVERY-X-0121,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0297,DISCOVERY-X-0123,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0402,DISCOVERY-X-0124,"exact outlet+headline, date within 3 days"
+PROQUEST-A-0403,DISCOVERY-X-0125,"exact outlet+headline, date within 3 days"
+MEDIACLOUD-A-0006,DISCOVERY-X-0126,exact canonical URL
+MEDIACLOUD-A-0018,DISCOVERY-X-0127,exact canonical URL
+MEDIACLOUD-A-0028,DISCOVERY-X-0128,exact canonical URL
+PROQUEST-A-0376,DISCOVERY-X-0137,"exact outlet+headline, date within 3 days"
+MEDIACLOUD-A-0031,DISCOVERY-X-0140,exact canonical URL
+MEDIACLOUD-A-0032,DISCOVERY-X-0141,exact canonical URL
+MEDIACLOUD-P-0039,DISCOVERY-X-0142,exact canonical URL
+MEDIACLOUD-P-0043,DISCOVERY-X-0143,exact canonical URL
