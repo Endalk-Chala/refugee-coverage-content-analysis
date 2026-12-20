@@ -81,6 +81,11 @@ refugee-coverage-content-analysis/
 The coding workbook is generated from `vars.py`; changes to variables are made there and
 the workbook rebuilt with `scripts/build_workbook.py`.
 
+**18 December 2026 calibration revision:** the canonical codebook is now v0.5. See
+[the revision log](docs/codebook_v0.5_revision_log.md). The checked-in binary workbook
+is still v0.4; regenerate it with the updated script before using it for v0.5 coding.
+The ten-item second calibration remains separate from formal reliability and production.
+
 ## Corpus status
 
 As of 31 October 2026 the corpus holds 76 full-text items (about 67,700 words), 69 of them

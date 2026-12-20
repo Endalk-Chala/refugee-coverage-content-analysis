@@ -2,7 +2,7 @@
 
 ## Asymmetrical Refugee Legitimation
 
-Version 0.4, 13 December 2026. Generated from `vars.py`; edit there, not here.
+Version 0.5, 18 December 2026. Generated from `vars.py`; edit there, not here.
 
 The unit of analysis is the news item. One row per in-sample item in the `coding` sheet, one row per retrieved item in `register`. In-sample items are news items with `sample_role` core, from the seven outlets searched in library databases (New York Times, Washington Post, Wall Street Journal, CNN, Star Tribune, St. Paul Pioneer Press, MinnPost). Opinion pieces and context items are registered and counted, not coded.
 
@@ -52,7 +52,7 @@ Two further fields: `coding_order`, a random number used to shuffle the corpus b
 
 Level of measurement: nominal.
 
-One code, the one the lead and the first three paragraphs establish. If the lead and the body disagree, code the lead and flag for adjudication.
+Read the entire item. Select the single problem that dominates the headline, narrative development, explanatory evidence and overall interpretation together. The lead is evidence, not a controlling rule. Where two problems compete, choose the one most substantively developed and central to the story; flag genuinely ambiguous ties and explain the competing readings in coder_notes. Distinguish the problem to be understood or solved from how the refugee population is characterised.
 
 | code | meaning |
 |---|---|
@@ -290,15 +290,15 @@ Explicit only. The paper's claim is that race works through the other variables;
 
 Level of measurement: ordinal.
 
-Coded separately and deliberately: an item can be warm toward people and warm toward the policy that reopens their status.
+Judge the article's overall presentation of the government action (its language, contextual evidence and editorial treatment across the entire item), not a tally of quoted sources' opinions. A source's criticism or praise alone is not a journalist's evaluation. Attributed positions matter only as part of the article's presentation. A neutral report of strongly opposing views can be neutral or balanced. Distinguish evaluation of the policy from evaluation of the people. Use intensity anchors consistently; flag uncertain close calls.
 
 | code | meaning |
 |---|---|
-| `-2` | Strongly negative. |
-| `-1` | Negative. |
-| `0` | Neutral or balanced. |
-| `1` | Positive. |
-| `2` | Strongly positive. |
+| `-2` | Strongly negative: sustained, pronounced criticism or discrediting of the policy. |
+| `-1` | Moderately negative: discernibly critical overall presentation. |
+| `0` | Neutral or balanced: descriptive or substantively balanced treatment. |
+| `1` | Moderately positive: discernibly supportive overall presentation. |
+| `2` | Strongly positive: sustained, pronounced endorsement or justification. |
 
 ## Deservingness criteria (CARIN)
 
@@ -391,7 +391,7 @@ Favourable: gratitude, respect for the law, cooperation with authorities, effort
 
 Level of measurement: nominal.
 
-Leave blank where there is no such judgement. Code the voice that carries it with most weight. Journalist means the outlet's own voice, with no attribution.
+Leave blank where there is no such judgement. Attribute favourable attitude to the source that actually expresses or clearly conveys the evaluation. Quoting or paraphrasing a source does not make the evaluation the journalist's own. Choose the source category carrying the most weight; use multiple only when different categories receive comparable prominence, and name those categories in coder_notes. Use official, foreign_official, judge_court, legislator, refugee, advocate_legal, journalist or other_source as defined.
 
 | code | meaning |
 |---|---|
@@ -444,7 +444,7 @@ Leave blank where there is no such judgement. Code the voice that carries it wit
 
 Level of measurement: nominal.
 
-Favourable: work, skills, farming, business ownership, taxes paid, service to the community. Unfavourable: cost to taxpayers, reliance on benefits, misuse of public programmes. Code yes if at least one favourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
+Favourable: work, skills, farming, business ownership, taxes paid, service to the community. Unfavourable: taking without giving, or costs, benefits or misuse of programmes framed as non-contribution or reduced deservingness; economic circumstances alone are insufficient. Code yes if at least one favourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
 
 | code | meaning |
 |---|---|
@@ -477,7 +477,7 @@ Leave blank where there is no such judgement. Code the voice that carries it wit
 
 Level of measurement: nominal.
 
-Favourable: work, skills, farming, business ownership, taxes paid, service to the community. Unfavourable: cost to taxpayers, reliance on benefits, misuse of public programmes. Code yes if at least one unfavourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
+Favourable: work, skills, farming, business ownership, taxes paid, service to the community. Unfavourable: taking without giving, or costs, benefits or misuse of programmes framed as non-contribution or reduced deservingness; economic circumstances alone are insufficient. For unfavourable reciprocity, count an explicit or clearly implied judgement that the affected refugees take without giving, exploit resources without contributing, fail to contribute, or are less deserving because of perceived non-contribution. Public assistance, programme costs, unemployment or employment barriers alone do not establish this judgement. Code yes if at least one unfavourable judgement on this ground appears anywhere in the item, whoever voices it and whether or not the item goes on to dispute it.
 
 | code | meaning |
 |---|---|
@@ -644,12 +644,19 @@ Leave blank where there is no such judgement. Code the voice that carries it wit
 
 Level of measurement: nominal.
 
-Same value list as refugee_frame. Leave blank where there is only one.
+Code the next most prominent distinct characterisation of the refugee population only when it is substantively developed through explanation, evidence or sustained discussion; a passing reference or separate problem is insufficient. Use one of the substantive refugee_frame categories, not the problem_definition categories. If none is developed, code none (not a structural blank). If refugee_frame is mixed, record the co-dominant frames in coder_notes; do not count either co-dominant as a secondary frame. Code a further distinct lower-weight frame only if genuinely developed; otherwise none. If the source text is unassessable, flag and leave blank.
 
 | code | meaning |
 |---|---|
-| `same_list_as_refugee_frame` | See refugee_frame. |
-| `none` | No second frame. |
+| `victim_deserving` | Persecuted, endangered, owed protection. |
+| `threat_security` | A danger to safety or order. |
+| `fraud_suspect` | Possibly dishonest; status possibly obtained improperly. |
+| `economic_burden` | A cost. |
+| `contributor_neighbour` | Working, contributing, embedded in local life. |
+| `bureaucratic_case` | A file, a number, a caseload; no human characterisation. |
+| `political_symbol` | Invoked to make a point about somebody else's politics. |
+| `contested_claimant` | A group whose claim to protection is presented as disputed, or as favoured over other groups. |
+| `none` | No substantively developed secondary characterisation. |
 
 ### `n_sources_advocacy`
 

@@ -1,0 +1,17 @@
+scope,test,variable,eligibility,reason,local_n,national_n,local_median,national_median,u,p,rank_biserial
+all_approved/parris_local_vs_national,H5,refugee_voice,firm_AI_agreement,,7,10,3.0,0.5,45.5,0.2947803419378223,0.30000000000000004
+all_approved/parris_local_vs_national,H5,n_sources_refugee,firm_AI_agreement,,7,10,1.0,0.5,40.5,0.6044404674702839,0.15714285714285725
+all_approved/parris_local_vs_national_excluding_sahan,H5,refugee_voice,firm_AI_agreement,,7,10,3.0,0.5,45.5,0.2947803419378223,0.30000000000000004
+all_approved/parris_local_vs_national_excluding_sahan,H5,n_sources_refugee,firm_AI_agreement,,7,10,1.0,0.5,40.5,0.6044404674702839,0.15714285714285725
+within_original_windows/parris_local_vs_national,H5,refugee_voice,firm_AI_agreement,,7,8,3.0,1.0,34.5,0.4628797636215509,0.2321428571428572
+within_original_windows/parris_local_vs_national,H5,n_sources_refugee,firm_AI_agreement,,7,8,1.0,1.0,29.5,0.9041313963833755,0.0535714285714286
+within_original_windows/parris_local_vs_national_excluding_sahan,H5,refugee_voice,firm_AI_agreement,,7,8,3.0,1.0,34.5,0.4628797636215509,0.2321428571428572
+within_original_windows/parris_local_vs_national_excluding_sahan,H5,n_sources_refugee,firm_AI_agreement,,7,8,1.0,1.0,29.5,0.9041313963833755,0.0535714285714286
+exclude_training/parris_local_vs_national,H5,refugee_voice,firm_AI_agreement,,7,10,3.0,0.5,45.5,0.2947803419378223,0.30000000000000004
+exclude_training/parris_local_vs_national,H5,n_sources_refugee,firm_AI_agreement,,7,10,1.0,0.5,40.5,0.6044404674702839,0.15714285714285725
+exclude_training/parris_local_vs_national_excluding_sahan,H5,refugee_voice,firm_AI_agreement,,7,10,3.0,0.5,45.5,0.2947803419378223,0.30000000000000004
+exclude_training/parris_local_vs_national_excluding_sahan,H5,n_sources_refugee,firm_AI_agreement,,7,10,1.0,0.5,40.5,0.6044404674702839,0.15714285714285725
+exclude_training_within_windows/parris_local_vs_national,H5,refugee_voice,firm_AI_agreement,,7,8,3.0,1.0,34.5,0.4628797636215509,0.2321428571428572
+exclude_training_within_windows/parris_local_vs_national,H5,n_sources_refugee,firm_AI_agreement,,7,8,1.0,1.0,29.5,0.9041313963833755,0.0535714285714286
+exclude_training_within_windows/parris_local_vs_national_excluding_sahan,H5,refugee_voice,firm_AI_agreement,,7,8,3.0,1.0,34.5,0.4628797636215509,0.2321428571428572
+exclude_training_within_windows/parris_local_vs_national_excluding_sahan,H5,n_sources_refugee,firm_AI_agreement,,7,8,1.0,1.0,29.5,0.9041313963833755,0.0535714285714286

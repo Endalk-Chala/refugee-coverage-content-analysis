@@ -1,0 +1,13 @@
+case,direction,voice,n,observed,applicable,eligibility,reason
+afrikaner,favourable,official,63,71,71,tentative_only,carin_need_favourable_voice
+afrikaner,favourable,refugee,7,71,71,tentative_only,carin_need_favourable_voice
+afrikaner,favourable,journalist,1,71,71,tentative_only,carin_need_favourable_voice
+afrikaner,unfavourable,journalist,52,70,70,tentative_only,carin_need_unfavourable_voice
+afrikaner,unfavourable,foreign_official,9,70,70,tentative_only,carin_need_unfavourable_voice
+afrikaner,unfavourable,multiple,5,70,70,tentative_only,carin_need_unfavourable_voice
+afrikaner,unfavourable,other_source,4,70,70,tentative_only,carin_need_unfavourable_voice
+parris,favourable,advocate_legal,6,15,15,tentative_only,carin_need_favourable_voice
+parris,favourable,refugee,3,15,15,tentative_only,carin_need_favourable_voice
+parris,favourable,journalist,3,15,15,tentative_only,carin_need_favourable_voice
+parris,favourable,judge_court,3,15,15,tentative_only,carin_need_favourable_voice
+parris,unfavourable,official,1,1,1,tentative_only,carin_need_unfavourable_voice

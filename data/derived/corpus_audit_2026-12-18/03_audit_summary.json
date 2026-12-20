@@ -1,0 +1,76 @@
+{
+  "source_rows": 1441,
+  "source_counts": {
+    "discovery": 145,
+    "mediacloud": 440,
+    "proquest": 780,
+    "retrieval": 76
+  },
+  "unified_groups": 958,
+  "linked_rows": 483,
+  "links_by_rule": {
+    "exact canonical URL": 110,
+    "exact outlet+headline, date within 3 days": 58,
+    "same register story_id": 315
+  },
+  "roles": {
+    "context_extension": 26,
+    "context_in_window": 170,
+    "core_extension": 29,
+    "core_in_window": 178,
+    "discovery": 63,
+    "excluded": 300,
+    "opinion_extension": 28,
+    "opinion_in_window": 82,
+    "review": 82
+  },
+  "case_role": [
+    {
+      "case": "afrikaner",
+      "roles": {
+        "context_extension": 8,
+        "context_in_window": 24,
+        "core_extension": 26,
+        "core_in_window": 116,
+        "excluded": 136,
+        "opinion_extension": 21,
+        "opinion_in_window": 34,
+        "review": 50
+      }
+    },
+    {
+      "case": "parris",
+      "roles": {
+        "context_extension": 18,
+        "context_in_window": 146,
+        "core_extension": 3,
+        "core_in_window": 62,
+        "excluded": 162,
+        "opinion_extension": 7,
+        "opinion_in_window": 48,
+        "review": 32
+      }
+    },
+    {
+      "case": "",
+      "roles": {
+        "discovery": 63,
+        "excluded": 2
+      }
+    }
+  ],
+  "conflicts": 27,
+  "possible_duplicates": 8,
+  "approved_rows": 101,
+  "approved_by_case": {
+    "afrikaner": 79,
+    "parris": 22
+  },
+  "approved_window": {
+    "no": 18,
+    "yes": 83
+  },
+  "review_queue": 162,
+  "overlay_rows": 295,
+  "overlay_matched": 295
+}

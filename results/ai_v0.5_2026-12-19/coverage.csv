@@ -1,0 +1,7 @@
+coder,phase,expected,files_present,valid_records,coded,blocked,missing_or_invalid
+01,training,10,0,0,0,0,10
+02,training,10,0,0,0,0,10
+01,reliability,50,50,50,50,0,0
+02,reliability,50,50,50,50,0,0
+01,main,41,41,41,41,0,0
+02,main,41,41,41,41,0,0

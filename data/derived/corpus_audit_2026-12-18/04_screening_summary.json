@@ -1,0 +1,19 @@
+{
+  "actions": {
+    "confirm_case_date_and_text": 63,
+    "retain_provisional_role_flag_conflict": 13,
+    "hold_outside_original_window": 15,
+    "retain_approved_flag_conflict": 4,
+    "retrieve_fulltext_and_screen": 67
+  },
+  "core_in_window_text_availability": {
+    "historical_retrieval_log_only": 68,
+    "not_found_in_supplied_archives": 27,
+    "approved_packet_verified": 83
+  },
+  "core_extension_text_availability": {
+    "not_found_in_supplied_archives": 11,
+    "approved_packet_verified": 18
+  },
+  "packet_verified": 101
+}

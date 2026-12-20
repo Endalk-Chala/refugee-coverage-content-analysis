@@ -91,8 +91,8 @@ def alpha(units, lom="nominal"):
     Do = sum(coinc[(c, k)] * d2(c, k) for c in values for k in values) / n
     De = sum(n_c[c] * n_c[k] * d2(c, k) for c in values for k in values) / (n * (n - 1))
     if De == 0:
-        # every coder gave the same value to everything: perfect agreement, no variance
-        return (1.0 if Do == 0 else None), len(units), dict(n_pairable=len(units), n_values=n)
+        # No expected disagreement: alpha is undefined, even at 100% exact agreement.
+        return None, len(units), dict(n_pairable=len(units), n_values=n, Do=Do, De=De, k=len(values))
     return 1.0 - Do / De, len(units), dict(n_pairable=len(units), n_values=n,
                                            Do=Do, De=De, k=len(values))
 
@@ -168,7 +168,7 @@ def main(path, compare="round"):
         for name, val, tier in sorted(weak, key=lambda x: x[1]):
             print(f"  {name} ({tier}) {val:.3f}")
         print("\nA variable that fails is usually a definition problem, not a coding problem.")
-        print("Rewrite its rule in vars.py, rebuild the workbook, re-code the subsample, and")
+        print("For a future version only: revise its rule, rebuild and re-code the subsample, and")
         print("log BOTH runs in the reliability_log sheet. Reporting only the second run is")
         print("the thing reviewers catch.")
 
@@ -202,6 +202,10 @@ def selftest():
     good = perfect == 1.0
     ok &= good
     print(f"   perfect agreement    expected 1.000  got {perfect:.3f}  {'pass' if good else 'FAIL'}")
+    constant, _, _ = alpha([["a", "a"], ["a", "a"]], "nominal")
+    good = constant is None
+    ok &= good
+    print(f"   no variation         expected undefined   got {constant}  {'pass' if good else 'FAIL'}")
     systematic, _, _ = alpha([["a", "b"], ["a", "b"], ["b", "a"], ["b", "a"]], "nominal")
     good = systematic < 0
     ok &= good

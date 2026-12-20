@@ -64,7 +64,7 @@ ws.column_dimensions["A"].width = 26
 ws.column_dimensions["B"].width = 104
 rows = [
     ("Asymmetrical Refugee Legitimation", None),
-    ("Coding workbook, version 0.4. Two human coders; see the codebook, Reliability design.", None),
+    ("Coding workbook, version 0.5. Two human coders; see the codebook, Reliability design.", None),
     ("Author", "Endalkachew H. Chala, Community Fellow, Center for an Informed Public, University of Washington"),
     ("Built", "24 November 2026 (v0.1: 23 September 2026)"),
     (None, None),
@@ -197,10 +197,7 @@ for name, vals in extra.items():
 for v in VARIABLES:
     if v["lom"] == "ratio" or not v["values"]:
         continue
-    if v["name"] == "secondary_frame":
-        vals = [c for c, _ in next(x for x in VARIABLES if x["name"] == "refugee_frame")["values"]] + ["none"]
-    else:
-        vals = [c for c, _ in v["values"]]
+    vals = [c for c, _ in v["values"]]
     lists[v["name"]] = vals
 
 for name, vals in lists.items():
@@ -284,3 +281,4 @@ print("saved", OUT)
 print("register cols:", len(REG_COLS) + 2, "| coding cols:", len(CODING_COLS),
       "| variables:", len(VARIABLES), f"(core {len(CORE)}, extended {len(EXT)})",
       "| codebook rows:", n)
+

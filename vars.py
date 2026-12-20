@@ -73,7 +73,8 @@ _CARIN = [
     ("reciprocity", "Reciprocity",
      "Is the population presented as contributing in return, or as taking without giving?",
      "Favourable: work, skills, farming, business ownership, taxes paid, service to the community. "
-     "Unfavourable: cost to taxpayers, reliance on benefits, misuse of public programmes."),
+     "Unfavourable: taking without giving, or costs, benefits or misuse of programmes "
+     "framed as non-contribution or reduced deservingness; economic circumstances alone are insufficient."),
     ("identity", "Identity",
      "Is the population presented as culturally close to, or distant from, the receiving society?",
      "Favourable: shared values, language, faith or way of life; 'neighbours'; belonging to the "
@@ -105,7 +106,13 @@ def _carin_variables():
             out.append(dict(
                 name=f"carin_{key}_{side}", tier="core", lom="nominal",
                 question=f"{label}: does the item carry a judgement that {meaning} the population's claim to protection? {question}",
-                rule=guide + f" Code yes if at least one {side} judgement on this ground appears "
+                rule=guide + (" For unfavourable reciprocity, count an explicit or clearly implied "
+                              "judgement that the affected refugees take without giving, exploit resources "
+                              "without contributing, fail to contribute, or are less deserving because "
+                              "of perceived non-contribution. Public assistance, programme costs, "
+                              "unemployment or employment barriers alone do not establish this judgement."
+                              if key == "reciprocity" and side == "unfavourable" else "")
+                     + f" Code yes if at least one {side} judgement on this ground appears "
                      "anywhere in the item, whoever voices it and whether or not the item goes on "
                      "to dispute it.",
                 values=[("yes", f"At least one {side} judgement on this ground."),
@@ -113,8 +120,16 @@ def _carin_variables():
             out.append(dict(
                 name=f"carin_{key}_{side}_voice", tier="core", lom="nominal",
                 question=f"{label}: who makes the {side} judgement?",
-                rule="Leave blank where there is no such judgement. Code the voice that carries it "
-                     "with most weight. Journalist means the outlet's own voice, with no attribution.",
+                rule=("Leave blank where there is no such judgement. Attribute favourable attitude to the "
+                      "source that actually expresses or clearly conveys the evaluation. Quoting or "
+                      "paraphrasing a source does not make the evaluation the journalist's own. "
+                      "Choose the source category carrying the most weight; use multiple only "
+                      "when different categories receive comparable prominence, and name those "
+                      "categories in coder_notes. Use official, foreign_official, judge_court, "
+                      "legislator, refugee, advocate_legal, journalist or other_source as defined."
+                      if key == "attitude" and side == "favourable" else
+                      "Leave blank where there is no such judgement. Code the voice that carries it "
+                      "with most weight. Journalist means the outlet's own voice, with no attribution."),
                 values=VOICE_VALUES))
     return out
 
@@ -123,8 +138,12 @@ CARIN_VARIABLES = _carin_variables()
 VARIABLES = [
     dict(name="problem_definition", tier="core", lom="nominal",
          question="What does the item present as the problem to be understood or solved?",
-         rule="One code, the one the lead and the first three paragraphs establish. If the lead and "
-              "the body disagree, code the lead and flag for adjudication.",
+         rule="Read the entire item. Select the single problem that dominates the headline, narrative "
+              "development, explanatory evidence and overall interpretation together. The lead is "
+              "evidence, not a controlling rule. Where two problems compete, choose the one most "
+              "substantively developed and central to the story; flag genuinely ambiguous ties and "
+              "explain the competing readings in coder_notes. Distinguish the problem to be "
+              "understood or solved from how the refugee population is characterised.",
          values=[
              ("humanitarian_protection", "People need protection and the question is whether they get it."),
              ("racial_persecution_abroad", "A group is being persecuted in its home country on racial or ethnic grounds."),
@@ -157,8 +176,23 @@ VARIABLES = [
          ]),
     dict(name="secondary_frame", tier="extended", lom="nominal",
          question="The next most prominent characterisation, if any.",
-         rule="Same value list as refugee_frame. Leave blank where there is only one.",
-         values=[("same_list_as_refugee_frame", "See refugee_frame."), ("none", "No second frame.")]),
+         rule="Code the next most prominent distinct characterisation of the refugee population only "
+              "when it is substantively developed through explanation, evidence or sustained "
+              "discussion; a passing reference or separate problem is insufficient. Use one of "
+              "the substantive refugee_frame categories, not the problem_definition categories. "
+              "If none is developed, code none (not a structural blank). If refugee_frame is mixed, "
+              "record the co-dominant frames in coder_notes; do not count either co-dominant as a "
+              "secondary frame. Code a further distinct lower-weight frame only if genuinely "
+              "developed; otherwise none. If the source text is unassessable, flag and leave blank.",
+         values=[("victim_deserving", "Persecuted, endangered, owed protection."),
+                 ("threat_security", "A danger to safety or order."),
+                 ("fraud_suspect", "Possibly dishonest; status possibly obtained improperly."),
+                 ("economic_burden", "A cost."),
+                 ("contributor_neighbour", "Working, contributing, embedded in local life."),
+                 ("bureaucratic_case", "A file, a number, a caseload; no human characterisation."),
+                 ("political_symbol", "Invoked to make a point about somebody else's politics."),
+                 ("contested_claimant", "A group whose claim to protection is presented as disputed, or as favoured over other groups."),
+                 ("none", "No substantively developed secondary characterisation.")]),
     dict(name="primary_source_type", tier="core", lom="nominal",
          question="Who is the first substantive source, by position in the text?",
          rule="First source quoted or paraphrased below the lead. Not the reporter, not a document "
@@ -277,10 +311,18 @@ VARIABLES = [
                  ("1", "Positive."), ("2", "Strongly positive.")]),
     dict(name="tone_policy", tier="core", lom="ordinal",
          question="Overall valence toward the government action.",
-         rule="Coded separately and deliberately: an item can be warm toward people and warm toward "
-              "the policy that reopens their status.",
-         values=[("-2", "Strongly negative."), ("-1", "Negative."), ("0", "Neutral or balanced."),
-                 ("1", "Positive."), ("2", "Strongly positive.")]),
+         rule="Judge the article's overall presentation of the government action (its language, contextual "
+              "evidence and editorial treatment across the entire item), not a tally of quoted "
+              "sources' opinions. A source's criticism or praise alone is not a journalist's "
+              "evaluation. Attributed positions matter only as part of the article's presentation. "
+              "A neutral report of strongly opposing views can be neutral or balanced. Distinguish "
+              "evaluation of the policy from evaluation of the people. Use intensity anchors "
+              "consistently; flag uncertain close calls.",
+         values=[("-2", "Strongly negative: sustained, pronounced criticism or discrediting of the policy."),
+                 ("-1", "Moderately negative: discernibly critical overall presentation."),
+                 ("0", "Neutral or balanced: descriptive or substantively balanced treatment."),
+                 ("1", "Moderately positive: discernibly supportive overall presentation."),
+                 ("2", "Strongly positive: sustained, pronounced endorsement or justification.")]),
     dict(name="numeric_claims_present", tier="extended", lom="nominal",
          question="Does the item carry a statistic about the population or the programme?",
          rule="Counts, rates, costs, caseloads.", values=[("yes", ""), ("no", "")]),

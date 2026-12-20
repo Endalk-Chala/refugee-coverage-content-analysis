@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import vars as V  # noqa: E402
 
-DEFAULT_VERSION = "Version 0.4, 13 December 2026."
+DEFAULT_VERSION = "Version 0.5, 18 December 2026."
 
 INTRO = (
     "The unit of analysis is the news item. One row per in-sample item in the `coding` sheet, "
@@ -110,3 +110,4 @@ if __name__ == "__main__":
     with open(a.out, "w", encoding="utf-8") as f:
         f.write(text)
     print("wrote", a.out, "|", len(V.VARIABLES), "variables")
+
