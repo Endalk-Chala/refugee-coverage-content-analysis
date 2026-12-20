@@ -1,0 +1,48 @@
+{
+  "observed_legacy_95_rows": 95,
+  "priority_records_before": 19,
+  "priority_records_now": 21,
+  "delta_returned_unique_url_records": 12,
+  "delta_queries": 22,
+  "raw_discovery_rows": 417,
+  "distinct_exact_urls": 275,
+  "conservative_normalized_url_clusters": 268,
+  "triage": {
+    "LIKELY_OUTSIDE_WINDOW_URL_DATE": 10,
+    "TOPIC_SIGNAL_REQUIRES_SCREENING": 104,
+    "LOW_TOPIC_SIGNAL_REQUIRES_SCREENING": 59,
+    "LINKED_EXISTING_QUEUE": 47,
+    "LIKELY_NONARTICLE_OR_FORMAT": 48
+  },
+  "historical_scope_categories": {
+    "wire": 34,
+    "partisan": 21,
+    "national_elite": 21,
+    "minnesota": 19
+  },
+  "priority_scope_categories": {
+    "minnesota": 9,
+    "national_elite": 4,
+    "wire": 6,
+    "partisan": 2
+  },
+  "archive_register_rows": 733,
+  "archive_local_present": 344,
+  "archive_local_missing": 389,
+  "archive_pilot_id_matches": 92,
+  "archive_pilot_id_and_file": 44,
+  "archive_prior_core_available": 43,
+  "hand_screen": {
+    "CONTEXT_LIKELY": 14,
+    "BORDERLINE_CORE_REVIEW": 5,
+    "GENRE_REVIEW_CONTEXT": 1,
+    "OUTSIDE_AFRIKANER_DATE_CROSS_CASE_REVIEW": 2,
+    "PRE_ANCHOR_CONTEXT_REVIEW": 1,
+    "OUTSIDE_PARRIS_DATE_CROSS_CASE_REVIEW": 1,
+    "OUTSIDE_PARRIS_DATE": 3,
+    "CONTEXT_OR_BROAD_REVIEW": 2,
+    "GENRE_ORIGIN_CONTEXT": 1
+  },
+  "new_fulltext_acquisitions": 0,
+  "new_final_eligible_articles": 0
+}

@@ -1,0 +1,23 @@
+﻿query_id,run_date,query,domain,requested_result_cap,returned_records_logged,total_index_hits,result_note
+D-R01,2026-12-20,site:nytimes.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,nytimes.com,5,0,unavailable,robots blocked
+D-R02,2026-12-20,site:washingtonpost.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,washingtonpost.com,5,1,unavailable,returned metadata entries; not exhaustive
+D-R03,2026-12-20,site:wsj.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,wsj.com,5,0,unavailable,no extract returned in batched search; not zero total index hits
+D-R04,2026-12-20,site:cnn.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,cnn.com,5,0,unavailable,robots blocked
+D-R05,2026-12-20,site:npr.org (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,npr.org,5,0,unavailable,robots blocked
+D-R06,2026-12-20,site:apnews.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,apnews.com,5,1,unavailable,returned metadata entries; not exhaustive
+D-R07,2026-12-20,site:reuters.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,reuters.com,5,1,unavailable,returned metadata entries; not exhaustive
+D-R08,2026-12-20,site:foxnews.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,foxnews.com,5,0,unavailable,no extract returned in batched search; not zero total index hits
+D-R09,2026-12-20,site:msnbc.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,msnbc.com,5,0,unavailable,robots blocked
+D-R10,2026-12-20,site:ms.now (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,ms.now,5,0,unavailable,robots blocked
+D-R11,2026-12-20,site:mprnews.org (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,mprnews.org,5,0,unavailable,no extract returned in batched search; not zero total index hits
+D-R12,2026-12-20,site:startribune.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,startribune.com,5,1,unavailable,returned metadata entries; not exhaustive
+D-R13,2026-12-20,site:sahanjournal.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,sahanjournal.com,5,0,unavailable,no extract returned in batched search; not zero total index hits
+D-R14,2026-12-20,site:minnpost.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,minnpost.com,5,0,unavailable,robots blocked
+D-R15,2026-12-20,site:twincities.com (refugees OR refugee) (Somali OR Minnesota OR PARRIS OR Afrikaner) after:2026-12-19 before:2026-12-21,twincities.com,5,0,unavailable,robots blocked
+D-B01,2026-12-20,"""Operation PARRIS"" after:2026-11-01 before:2026-12-21 Minnesota refugee re-verification news",,6,1,unavailable,returned metadata entries; not exhaustive
+D-B02,2026-12-20,"Minnesota refugees ""reverification"" ""refugee"" detention court December 2026 after:2026-11-01 before:2026-12-21",,6,0,unavailable,no extract returned in batched search; not zero total index hits
+D-B03,2026-12-20,Somali refugee deportation December 19 20 2026 Minnesota Sahan Journal MPR MinnPost NPR CNN MSNBC Fox News,,6,5,unavailable,returned metadata entries; not exhaustive
+D-S01,2026-12-20,"""Trump administration clears way to begin deporting thousands of Somali refugees"" CNN Aleena Fayaz December 18 2026",,5,5,unavailable,returned metadata entries; not exhaustive
+D-S02,2026-12-20,Minnesota Somali refugees Rubio December 19 20 2026 site:sahanjournal.com,,5,0,unavailable,no extract returned in batched search; not zero total index hits
+D-S03,2026-12-20,Minnesota Somali refugee removal Rubio December 18 19 20 2026 site:mprnews.org,,5,0,unavailable,no extract returned in batched search; not zero total index hits
+D-S04,2026-12-20,Somali refugees December 19 2026 Rubio Minnesota PARRIS PBS NPR Minnesota news,,5,0,unavailable,no extract returned in batched search; not zero total index hits
