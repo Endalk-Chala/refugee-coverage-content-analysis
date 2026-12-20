@@ -1,0 +1,11 @@
+case,classification,n,known,total,eligibility,reason
+afrikaner,favourable_only,1,59,59,firm_AI_agreement,
+afrikaner,unfavourable_only,0,59,59,firm_AI_agreement,
+afrikaner,both,58,59,59,firm_AI_agreement,
+afrikaner,neither,0,59,59,firm_AI_agreement,
+afrikaner,unknown,0,59,59,firm_AI_agreement,
+parris,favourable_only,13,15,15,firm_AI_agreement,
+parris,unfavourable_only,0,15,15,firm_AI_agreement,
+parris,both,1,15,15,firm_AI_agreement,
+parris,neither,1,15,15,firm_AI_agreement,
+parris,unknown,0,15,15,firm_AI_agreement,

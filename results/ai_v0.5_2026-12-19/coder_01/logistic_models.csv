@@ -1,0 +1,21 @@
+scope,criterion,eligibility,reason,n,minority_events,parameters,epv
+all_approved,control,not_tested_unreliable,carin_control_favourable=below_threshold,,,,
+all_approved,attitude,tentative_only,"Not fitted: EPV < 10, missing case contrast or rank deficient",91.0,16.0,3.0,5.333333333333333
+all_approved,reciprocity,not_tested_unreliable,carin_reciprocity_unfavourable=below_threshold,,,,
+all_approved,identity,not_tested_unreliable,carin_identity_unfavourable=not_estimable,,,,
+all_approved,need,firm_AI_agreement,"Not fitted: EPV < 10, missing case contrast or rank deficient",91.0,4.0,3.0,1.3333333333333333
+within_original_windows,control,not_tested_unreliable,carin_control_favourable=below_threshold,,,,
+within_original_windows,attitude,tentative_only,"Not fitted: EPV < 10, missing case contrast or rank deficient",74.0,12.0,3.0,4.0
+within_original_windows,reciprocity,not_tested_unreliable,carin_reciprocity_unfavourable=below_threshold,,,,
+within_original_windows,identity,not_tested_unreliable,carin_identity_unfavourable=not_estimable,,,,
+within_original_windows,need,firm_AI_agreement,"Not fitted: EPV < 10, missing case contrast or rank deficient",74.0,1.0,3.0,0.3333333333333333
+exclude_training,control,not_tested_unreliable,carin_control_favourable=below_threshold,,,,
+exclude_training,attitude,tentative_only,"Not fitted: EPV < 10, missing case contrast or rank deficient",91.0,16.0,3.0,5.333333333333333
+exclude_training,reciprocity,not_tested_unreliable,carin_reciprocity_unfavourable=below_threshold,,,,
+exclude_training,identity,not_tested_unreliable,carin_identity_unfavourable=not_estimable,,,,
+exclude_training,need,firm_AI_agreement,"Not fitted: EPV < 10, missing case contrast or rank deficient",91.0,4.0,3.0,1.3333333333333333
+exclude_training_within_windows,control,not_tested_unreliable,carin_control_favourable=below_threshold,,,,
+exclude_training_within_windows,attitude,tentative_only,"Not fitted: EPV < 10, missing case contrast or rank deficient",74.0,12.0,3.0,4.0
+exclude_training_within_windows,reciprocity,not_tested_unreliable,carin_reciprocity_unfavourable=below_threshold,,,,
+exclude_training_within_windows,identity,not_tested_unreliable,carin_identity_unfavourable=not_estimable,,,,
+exclude_training_within_windows,need,firm_AI_agreement,"Not fitted: EPV < 10, missing case contrast or rank deficient",74.0,1.0,3.0,0.3333333333333333
