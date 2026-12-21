@@ -1,0 +1,42 @@
+{
+  "queue_records": 114,
+  "received_records": 9,
+  "distinct_supplied_articles": 8,
+  "confirmed_duplicate_alias_records": 1,
+  "still_missing_records": 105,
+  "original_inaccessible_page_records": 9,
+  "original_inaccessible_records_still_missing_text": 0,
+  "provisional_core_original_news_candidates": 3,
+  "unique_opinion_context_articles": 4,
+  "provisional_related_policy_context_articles": 1,
+  "new_final_eligible_articles": 0,
+  "note": "All nine previously inaccessible records now have investigator-supplied text; two are captures of one article. The remaining 105 article texts have not been acquired. All newly supplied texts await final edition/completeness and eligibility audit.",
+  "prior_total_retrieval_records": 116,
+  "prior_records_matched_to_existing_materials": 2,
+  "prior_access_disposition": {
+    "REGISTERED_URL_PAGE_REACHED": 76,
+    "SEARCH_REF_PAGE_REACHED": 11,
+    "NO_REACHABLE_ARTICLE_PAGE": 9,
+    "ALTERNATE_PAGE_REACHED": 18
+  },
+  "received_records_by_screening": {
+    "PROVISIONAL_CORE_CANDIDATE_PENDING_FINAL_SCREENING": 3,
+    "OPINION_CONTEXT_NOT_PRIMARY_PENDING_FINAL_SCREENING": 4,
+    "DUPLICATE_ALIAS_OPINION_CONTEXT_NOT_PRIMARY": 1,
+    "PROVISIONAL_RELATED_POLICY_CONTEXT_PENDING_FINAL_SCREENING": 1
+  },
+  "outstanding_records_by_registered_outlet": {
+    "AP": 20,
+    "CNN": 2,
+    "Fox News": 18,
+    "MPR News": 14,
+    "MSNBC/MS NOW": 1,
+    "NPR": 18,
+    "Reuters": 20,
+    "Sahan Journal": 6,
+    "Star Tribune": 3,
+    "Washington Post": 2,
+    "MinnPost": 1
+  },
+  "fulltext_files_in_public_commit": 0
+}
